@@ -1,4 +1,3 @@
-#vanilla 
 # Lucent Vanilla
 
 _A vanilla experience, just better._
