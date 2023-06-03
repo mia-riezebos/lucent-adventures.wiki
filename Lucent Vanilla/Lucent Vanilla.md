@@ -4,7 +4,9 @@ _A vanilla experience, just better._
 
 based on Better Adventures+ by flowstate
 
-## Resource Packs & Shaders
+
+
+## List of Mods
 
 ### Resource Packs
 - Lucent Tweaks (Vanilla Tweaks)
@@ -15,8 +17,6 @@ based on Better Adventures+ by flowstate
 - Rethinking Voxels (Alpha + Beta)
 - SEUS (PTGI + HRR + Renewed)
 - Solas
-
-## List of Mods
 
 ### QoL & Vanilla+ Mods
 - Advancement Plaques
@@ -86,11 +86,6 @@ based on Better Adventures+ by flowstate
 - [Better Third Person](https://legacy.curseforge.com/minecraft/mc-mods/better-third-person)
 - [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)
 - [Effective](https://legacy.curseforge.com/minecraft/mc-mods/effective)
-- [ExtraSounds](https://legacy.curseforge.com/minecraft/mc-mods/extrasounds)
-- [Fresh Animations](https://legacy.curseforge.com/minecraft/texture-packs/fresh-animations)
-- [HerdsPanic](https://legacy.curseforge.com/minecraft/mc-mods/herdspanic)
-- [Nyf's Spiders](https://legacy.curseforge.com/minecraft/mc-mods/nyfs-spiders)
-- [Vanilla Tweaks](https://legacy.curseforge.com/minecraft/mc-mods/vanillatweaks)
 - [YDM's Weapon Master](https://legacy.curseforge.com/minecraft/mc-mods/ydms-weapon-master)
 
 ### External Libs
