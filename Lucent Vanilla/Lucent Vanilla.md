@@ -1,5 +1,3 @@
-# Lucent Vanilla
-
 _A vanilla experience, just better._
 
 based on Better Adventures+ by flowstate
