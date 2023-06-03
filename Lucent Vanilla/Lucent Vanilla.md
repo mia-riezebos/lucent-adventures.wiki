@@ -4,7 +4,12 @@ _A vanilla experience, just better._
 
 based on Better Adventures+ by flowstate
 
+## Get Started
 
+This modpack can be installed through multiple different launchers. I highly recommend [AT Launcher](https://atlauncher.com/about). You can refer to the [Modrinth Documentation](https://docs.modrinth.com/docs/modpacks/playing_modpacks/) to learn how to install this modpack using your preferred launcher.
+
+- [Lucent Vanilla on Modrinth](https://modrinth.com/modpack/lucent-vanilla)
+- Lucent Vanilla on CurseForge (Coming Soon)
 
 ## List of Mods
 
