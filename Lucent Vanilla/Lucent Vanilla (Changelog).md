@@ -1,5 +1,12 @@
-#vanilla
-# v1.0.0
+## v0.1.1-beta
+
+- Removed shader packs:
+	- SEUS PTGI (E12)
+	- SEUS PTGI (HRR Test 2.1)
+	- SEUS Renewed (v1.0.1)
+
+## v0.1.0-beta
+
 - Added Mods:
 	- Advancement Plaques
 	- AmbientSounds
