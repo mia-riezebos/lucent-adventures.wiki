@@ -1,6 +1,6 @@
 ## v0.1.1-beta
 
-- Removed shader packs:
+- Removed Shader Packs:
 	- SEUS PTGI (E12)
 	- SEUS PTGI (HRR Test 2.1)
 	- SEUS Renewed (v1.0.1)
