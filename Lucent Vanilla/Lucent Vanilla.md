@@ -44,6 +44,7 @@ This modpack can be installed through multiple different launchers. I highly rec
 - Iris Shaders
 - Item Borders
 - Item Highlighter
+- Legendary Tooltips
 - Mod Menu
 - Mouse Wheelie
 - Not Enough Animations
@@ -58,7 +59,6 @@ This modpack can be installed through multiple different launchers. I highly rec
 - Sound Physics Remastered
 - VTDownloader
 - Visuality
-- Legendary Tooltips
 
 ### Performance Optimization Mods
 - Cull Leaves

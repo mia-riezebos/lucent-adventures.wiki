@@ -1,6 +1,5 @@
 #vanilla
 # v1.0.0
-#client 
 - Added Mods:
 	- Advancement Plaques
 	- AmbientSounds
