@@ -1,6 +1,6 @@
 _A vanilla experience, just better._
 
-based on Better Adventures+ by flowstate
+based on [Better Adventures+](https://www.curseforge.com/minecraft/modpacks/better-adventures-plus) by [flowstate](https://legacy.curseforge.com/members/flowstatevideo/projects)
 
 ## Get Started
 
@@ -18,7 +18,6 @@ This modpack can be installed through multiple different launchers. I highly rec
 ### Shader Packs
 - Complementary Reimagined
 - Rethinking Voxels (Alpha + Beta)
-- SEUS (PTGI + HRR + Renewed)
 - Solas
 
 ### QoL & Vanilla+ Mods
