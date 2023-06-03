@@ -1,0 +1,82 @@
+#vanilla
+# v1.0.0
+#client 
+- Added Mods:
+	- Advancement Plaques
+	- AmbientSounds
+	- AppleSkin
+	- Architectury API
+	- ARRP
+	- Better Advancements
+	- Better Biome Blend
+	- Better Third Person
+	- BetterF3
+	- Blur
+	- Camera Utils
+	- CameraOverhaul
+	- Cave Dust
+	- Cherished Worlds
+	- Cloth Config API
+	- Continuity
+	- Controlling
+	- CreativeCore
+	- Cull Leaves
+	- DashLoader
+	- Eating Animation
+	- Effective
+	- EnhancedVisuals
+	- Entity Culling
+	- Entity Model Features \[CEM]
+	- Entity Texture Features
+	- ExtraSounds
+	- Falling Leaves
+	- FerriteCore
+	- First-person Model
+	- Forge Config API Port
+	- Fresh Animations
+	- HerdsPanic
+	- Iceberg
+	- Indium
+	- InvMove
+	- Iris Shaders
+	- Item Borders
+	- Item Highlighter
+	- LazyDFU
+	- Legendary Tooltips
+	- Lithium
+	- MidnightLib
+	- Mod Menu
+	- More Culling
+	- Mouse Wheelie
+	- Not Enough Animations
+	- Nyf's Spiders
+	- Presence Footsteps
+	- Prism
+	- Quilted Fabric API
+	- Reese's Sodium Options
+	- Replay Voice Chat
+	- ReplayMod
+	- Roughly Enough Items (REI)
+	- Satin API
+	- Searchables
+	- ShulkerBoxTooltip
+	- Simple Voice Chat
+	- Smooth Swapping
+	- Sodium
+	- Sodium Extra
+	- Sound Categories
+	- Sound Physics Remastered
+	- Starlight
+	- Vanilla Tweaks
+	- Visuality
+	- VTDownloader
+	- YDM's Weapon Master
+- Added Resource Packs:
+	- Lucent Tweaks (Vanilla Tweaks)
+	- Fresh Animations
+- Added Shader Packs
+	- Complementary Reimagined
+	- Rethinking Voxels (Alpha + Beta)
+	- SEUS (PTGI + HRR + Renewed)
+	- Solas
+- Added default configs & binds
