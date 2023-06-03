@@ -21,6 +21,7 @@ This modpack can be installed through multiple different launchers. I highly rec
 - Solas
 
 ### QoL & Vanilla+ Mods
+- 3D Skin Layers
 - Advancement Plaques
 - AmbientSounds
 - AppleSkin

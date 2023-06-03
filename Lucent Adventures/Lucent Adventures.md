@@ -9,6 +9,9 @@ This modpack can be installed through multiple different launchers. I highly rec
 - [Lucent Adventures on Modrinth](https://modrinth.com/modpack/lucent-adventures)
 - Lucent Adventures on CurseForge (Coming Soon)
 
+## Candidates
+- [Better Combat](https://modrinth.com/mod/better-combat)
+
 ## List of Mods
 
 ### Resource Packs
