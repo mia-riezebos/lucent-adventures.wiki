@@ -11,7 +11,10 @@ We recommend 3GB of allocated memory if you won't be playing with shaders, 6GB o
 - [Lucent Vanilla on Modrinth](https://modrinth.com/modpack/lucent-vanilla)
 - Lucent Vanilla on CurseForge (Coming Soon)
 
-## List of Mods
+## Complete List of Mods
+
+Mods with an asterisk (\*) were added in the most recent update of the modpack.
+Mods that have a link, originate from an external platform and require additional attribution.
 
 ### Resource Packs
 - [Excalibur](https://www.curseforge.com/minecraft/texture-packs/excalibur)*
@@ -70,7 +73,6 @@ We recommend 3GB of allocated memory if you won't be playing with shaders, 6GB o
 - Not Enough Animations
 - Presence Footsteps
 - Reese's Sodium Options
-- Replay Voice Chat
 - ReplayMod
 - Roughly Enough Items (REI)
 - ShulkerBoxTooltip
