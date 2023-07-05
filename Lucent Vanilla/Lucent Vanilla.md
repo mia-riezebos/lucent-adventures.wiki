@@ -6,14 +6,16 @@ based on [Better Adventures+](https://www.curseforge.com/minecraft/modpacks/bett
 
 This modpack can be installed through multiple different launchers. I highly recommend [AT Launcher](https://atlauncher.com/about). You can refer to the [Modrinth Documentation](https://docs.modrinth.com/docs/modpacks/playing_modpacks/) to learn how to install this modpack using your preferred launcher.
 
+We recommend 3GB of allocated memory if you won't be playing with shaders, 6GB of allocated memory if you _will_ be playing with shaders.
+
 - [Lucent Vanilla on Modrinth](https://modrinth.com/modpack/lucent-vanilla)
 - Lucent Vanilla on CurseForge (Coming Soon)
 
 ## List of Mods
 
 ### Resource Packs
-- Excalibur*
-- Excalibur Mod Support*
+- [Excalibur](https://www.curseforge.com/minecraft/texture-packs/excalibur)*
+- [Excalibur Mod Support](https://www.curseforge.com/minecraft/texture-packs/excalibur-mod-support)*
 - Lucent Tweaks (Vanilla Tweaks)
 - Fresh Animations
 

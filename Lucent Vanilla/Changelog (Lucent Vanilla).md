@@ -1,4 +1,5 @@
 ## v0.2.1-beta
+
 - Changed Default Options
 	- Shaders are now turned off by default
 	- Fixed some key bind conflicts
