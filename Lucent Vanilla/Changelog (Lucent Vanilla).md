@@ -1,3 +1,8 @@
+## v0.2.1-beta
+- Changed Default Options
+	- Shaders are now turned off by default
+	- Fixed some key bind conflicts
+
 ## v0.2.0-beta
 
 - Added Resource Packs
@@ -7,7 +12,6 @@
 	- Complementary Reimagines
 	- Solas
 - Added Mods
-	- 3D Skin Layers
 	- AuthMe
 	- Better Statistics Screen
 	- Boosted Brightness
@@ -46,6 +50,10 @@
 - Removed Mods
 	- Nyf's Spiders
 	- Replay Voice Chat
+
+## v0.1.2-beta
+- Added Mods
+	- 3D Skin Layers
 
 ## v0.1.1-beta
 
