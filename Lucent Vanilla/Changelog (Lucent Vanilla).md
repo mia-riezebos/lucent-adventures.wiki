@@ -1,3 +1,52 @@
+## v0.2.0-beta
+
+- Added Resource Packs
+	- Excalibur
+	- Excalibur Mod Support
+- Removed Shader Packs
+	- Complementary Reimagines
+	- Solas
+- Added Mods
+	- 3D Skin Layers
+	- AuthMe
+	- Better Statistics Screen
+	- Boosted Brightness
+	- Default Options
+	- Essential
+	- Extra Sounds
+	- Farsight
+	- Horse Debug Info
+	- Inventory Tabs
+	- InvMove
+	- LambDynamicLights
+	- Leave My Bars Alone
+	- Litematica
+	- megane
+	- MiniHUD
+	- No Chat Reports
+	- Trinkets
+	- VanillaTweaks
+	- WTHIT
+	- Xaero's Minimap
+	- Xaero's World Map
+	- ---
+	- Chunky
+	- Chunky Border
+	- Memory Leak Fix
+	- Spark
+	- ---
+	- badpackets
+	- Balm
+	- Collective
+	- Kiwi
+	- [MaliLib](https://www.curseforge.com/minecraft/mc-mods/malilib)
+	- Puzzles Lib
+	- Servux
+	- TCD Commons
+- Removed Mods
+	- Nyf's Spiders
+	- Replay Voice Chat
+
 ## v0.1.1-beta
 
 - Removed Shader Packs:
@@ -11,72 +60,72 @@
 	- Advancement Plaques
 	- AmbientSounds
 	- AppleSkin
-	- Architectury API
-	- ARRP
 	- Better Advancements
 	- Better Biome Blend
-	- Better Third Person
 	- BetterF3
+	- Better Third Person
 	- Blur
 	- Camera Utils
-	- CameraOverhaul
+	- Camera Overhaul
 	- Cave Dust
 	- Cherished Worlds
-	- Cloth Config API
 	- Continuity
 	- Controlling
-	- CreativeCore
 	- Cull Leaves
 	- DashLoader
 	- Eating Animation
 	- Effective
 	- EnhancedVisuals
 	- Entity Culling
-	- Entity Model Features \[CEM]
-	- Entity Texture Features
 	- ExtraSounds
 	- Falling Leaves
 	- FerriteCore
 	- First-person Model
-	- Forge Config API Port
 	- Fresh Animations
 	- HerdsPanic
-	- Iceberg
 	- Indium
-	- InvMove
 	- Iris Shaders
 	- Item Borders
 	- Item Highlighter
 	- LazyDFU
 	- Legendary Tooltips
 	- Lithium
-	- MidnightLib
 	- Mod Menu
 	- More Culling
 	- Mouse Wheelie
 	- Not Enough Animations
 	- Nyf's Spiders
 	- Presence Footsteps
-	- Prism
-	- Quilted Fabric API
 	- Reese's Sodium Options
 	- Replay Voice Chat
 	- ReplayMod
 	- Roughly Enough Items (REI)
-	- Satin API
-	- Searchables
 	- ShulkerBoxTooltip
 	- Simple Voice Chat
 	- Smooth Swapping
 	- Sodium
 	- Sodium Extra
-	- Sound Categories
 	- Sound Physics Remastered
 	- Starlight
 	- Vanilla Tweaks
 	- Visuality
 	- VTDownloader
 	- YDM's Weapon Master
+	- ---
+	- Architectury API
+	- ARRP
+	- Cloth Config API
+	- CreativeCore
+	- Entity Model Features \[CEM]
+	- Entity Texture Features
+	- Forge Config API Port
+	- Iceberg
+	- MidnightLib
+	- Prism
+	- Quilted Fabric API
+	- Satin API
+	- Searchables
+	- Sound Categories
 - Added Resource Packs:
 	- Lucent Tweaks (Vanilla Tweaks)
 	- Fresh Animations

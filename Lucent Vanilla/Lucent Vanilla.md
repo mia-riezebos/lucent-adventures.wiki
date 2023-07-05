@@ -12,41 +12,59 @@ This modpack can be installed through multiple different launchers. I highly rec
 ## List of Mods
 
 ### Resource Packs
+- Excalibur*
+- Excalibur Mod Support*
 - Lucent Tweaks (Vanilla Tweaks)
 - Fresh Animations
 
 ### Shader Packs
-- Complementary Reimagined
-- Rethinking Voxels (Alpha + Beta)
-- Solas
+- Rethinking Voxels
 
 ### QoL & Vanilla+ Mods
-- 3D Skin Layers
+- 3D Skin Layers*
 - Advancement Plaques
 - AmbientSounds
 - AppleSkin
+- AuthMe*
 - Better Advancements
 - Better Biome Blend
 - BetterF3
+- Better Statistics Screen*
+- [Better Third Person](https://legacy.curseforge.com/minecraft/mc-mods/better-third-person)
 - Blur
+- Boosted Brightness*
+- Camera Overhaul
 - Camera Utils
-- CameraOverhaul
 - Cave Dust
 - Cherished Worlds
 - Continuity
+- Controlling
+- [Damage Tilt](https://www.curseforge.com/minecraft/mc-mods/damage-tilt)
+- Default Options*
 - Eating Animation
-- EnhancedVisuals
-- Entity Model Features \[CEM]
-- Entity Texture Features
+- Effective
+- Enhanced Visuals
+- Essential*
+- Extra Sounds*
 - Falling Leaves
+- Farsight*
 - First-person Model
-- InvMove
+%%- HerdsPanic*%%
+- Horse Debug Info*
+- Inventory Tabs*
+- InvMove*
 - Iris Shaders
 - Item Borders
 - Item Highlighter
+- LambDynamicLights*
+- Leave My Bars Alone*
 - Legendary Tooltips
+- [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)*
+- megane*
+- MiniHUD*
 - Mod Menu
 - Mouse Wheelie
+- No Chat Reports*
 - Not Enough Animations
 - Presence Footsteps
 - Reese's Sodium Options
@@ -57,10 +75,18 @@ This modpack can be installed through multiple different launchers. I highly rec
 - Simple Voice Chat
 - Smooth Swapping
 - Sound Physics Remastered
+- Trinkets*
+- VanillaTweaks*
 - VTDownloader
 - Visuality
+- [YDM's Weapon Master](https://legacy.curseforge.com/minecraft/mc-mods/ydms-weapon-master)
+- WTHIT*
+- Xaero's Minimap*
+- Xaero's World Map*
 
 ### Performance Optimization Mods
+- Chunky*
+- Chunky Border*
 - Cull Leaves
 - DashLoader
 - Entity Culling
@@ -68,29 +94,33 @@ This modpack can be installed through multiple different launchers. I highly rec
 - Indium
 - LazyDFU
 - Lithium
+- Memory Leak Fix*
 - More Culling
 - Sodium
 - Sodium Extra
+- Spark*
 - Starlight
 
 ### Libs
 - Architectury API
+- [ARRP](https://legacy.curseforge.com/minecraft/mc-mods/arrp)
+- badpackets*
+- Balm*
 - Cloth Config API
-- CreativeCore
+- Collective*
+- Creative Core
+- Entity Model Features \[CEM]
+- Entity Texture Features
 - Forge Config API Port
 - Iceberg
+- Kiwi*
+- [MaliLib](https://www.curseforge.com/minecraft/mc-mods/malilib)*
 - MidnightLib
 - Prism
+- Puzzles Lib*
 - Quilted Fabric API
 - Satin API
 - Searchables
-
-### External Mods
-- [Better Third Person](https://legacy.curseforge.com/minecraft/mc-mods/better-third-person)
-- [Controlling](https://www.curseforge.com/minecraft/mc-mods/controlling)
-- [Effective](https://legacy.curseforge.com/minecraft/mc-mods/effective)
-- [YDM's Weapon Master](https://legacy.curseforge.com/minecraft/mc-mods/ydms-weapon-master)
-
-### External Libs
-- [ARRP](https://legacy.curseforge.com/minecraft/mc-mods/arrp)
+- Servux*
 - [Sound Categories](https://legacy.curseforge.com/minecraft/mc-mods/sound-categories)
+- TCD Commons*

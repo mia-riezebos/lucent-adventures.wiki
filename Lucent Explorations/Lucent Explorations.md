@@ -4,11 +4,15 @@ An adventurous modpack built to be played together. Built on [Lucent Vanilla](ht
 
 This modpack can be installed through multiple different launchers. I highly recommend [AT Launcher](https://atlauncher.com/about). You can refer to the [Modrinth Documentation](https://docs.modrinth.com/docs/modpacks/playing_modpacks/) to learn how to install this modpack using your preferred launcher.
 
+https://www.curseforge.com/minecraft/modpacks/bigchadguys-plus
+
 - Lucent Adventures on Modrinth (Coming Soon)
 - Lucent Adventures on CurseForge (Coming Soon)
+- 
+- [Origins](https://modrinth.com/mod/origins)
+
 
 ## Candidates
-- [Origins](https://modrinth.com/mod/origins)
 - [Immersive Structures](https://modrinth.com/mod/immersive-structures)
 - [Additional Additions](https://modrinth.com/mod/addadd) !!
 - [Ad Astra](https://modrinth.com/mod/ad-astra)
@@ -42,4 +46,5 @@ This modpack can be installed through multiple different launchers. I highly rec
 
 ### Mobs & Creatures
 - [Lovely Snails](https://modrinth.com/mod/lovely_snails)
+- [More Frogs](https://modrinth.com/mod/morefrogs)
 - 
