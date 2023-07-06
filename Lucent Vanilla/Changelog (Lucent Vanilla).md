@@ -8,7 +8,6 @@
 	- Fast Load
 	- ImmediatelyFast
 
-
 ## v0.2.2-beta
 
 - Changed Default Options
