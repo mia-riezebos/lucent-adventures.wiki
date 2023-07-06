@@ -1,3 +1,5 @@
+# Lucent Vanilla
+
 _A vanilla experience, just better._
 
 based on [Better Adventures+](https://www.curseforge.com/minecraft/modpacks/better-adventures-plus) by [flowstate](https://legacy.curseforge.com/members/flowstatevideo/projects)

@@ -1,3 +1,11 @@
+# Changelog
+
+## v0.2.2-beta
+
+- Changed Default Options
+	- Default to WIndowed Mode
+	- Change Fullscreen Resolution to Current
+
 ## v0.2.1-beta
 
 - Changed Default Options
