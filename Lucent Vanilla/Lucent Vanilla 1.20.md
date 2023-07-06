@@ -1,4 +1,4 @@
-# Lucent Vanilla
+# Lucent Vanilla (1.20.1)
 
 _A vanilla experience, just better._
 
@@ -27,14 +27,29 @@ Mods that have a link, originate from an external platform and require additiona
 ### Shader Packs
 - Rethinking Voxels
 
+### Update necessary
+- *Advancement Plaques*
+- *Better Biome Blend*
+- *[Damage Tilt](https://www.curseforge.com/minecraft/mc-mods/damage-tilt)*
+- *Effective*
+- *Extra Sounds*\*
+- *Horse Debug Info*\*
+- *Inventory Tabs*\*
+- *Item Borders*
+- *Item Highlighter*
+- *Legendary Tooltips*
+- *megane*\*
+- *Mouse Wheelie*
+- *Smooth Swapping*
+- *Trinkets*\*
+- *[YDM's Weapon Master](https://legacy.curseforge.com/minecraft/mc-mods/ydms-weapon-master)*
+
 ### QoL & Vanilla+ Mods
 - 3D Skin Layers*
-- Advancement Plaques
 - AmbientSounds
 - AppleSkin
 - AuthMe*
 - Better Advancements
-- Better Biome Blend
 - BetterF3
 - Better Statistics Screen*
 - [Better Third Person](https://legacy.curseforge.com/minecraft/mc-mods/better-third-person)
@@ -47,34 +62,24 @@ Mods that have a link, originate from an external platform and require additiona
 - Concurrent Chunk Management Engine*
 - Continuity
 - Controlling
-- [Damage Tilt](https://www.curseforge.com/minecraft/mc-mods/damage-tilt)
 - Default Options*
 - Dynamic FPS*
 - Eating Animation
-- Effective
 - Enhanced Visuals
 - Essential*
-- Extra Sounds*
 - Falling Leaves
-- Farsight*
+- [Farsight](https://www.curseforge.com/minecraft/mc-mods/farsight-fabric)*
 - Fast Load
 - First-person Model
 %%- HerdsPanic*%%
-- Horse Debug Info*
 - ImmediatelyFast
-- Inventory Tabs*
 - InvMove*
 - Iris Shaders
-- Item Borders
-- Item Highlighter
 - LambDynamicLights*
 - Leave My Bars Alone*
-- Legendary Tooltips
 - [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)*
-- megane*
-- MiniHUD*
+- [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud)*
 - Mod Menu
-- Mouse Wheelie
 - No Chat Reports*
 - Not Enough Animations
 - Presence Footsteps
@@ -83,22 +88,21 @@ Mods that have a link, originate from an external platform and require additiona
 - Roughly Enough Items (REI)
 - ShulkerBoxTooltip
 - Simple Voice Chat
-- Smooth Swapping
 - Sound Physics Remastered
-- Trinkets*
 - VanillaTweaks*
 - VTDownloader
 - Visuality
-- [YDM's Weapon Master](https://legacy.curseforge.com/minecraft/mc-mods/ydms-weapon-master)
 - WTHIT*
 - Xaero's Minimap*
 - Xaero's World Map*
 
+### Update necessary
+- *DashLoader*
+
 ### Performance Optimization Mods
 - Chunky*
 - Chunky Border*
-- Cull Leaves
-- DashLoader
+- Cull Less Leaves
 - Entity Culling
 - FerriteCore
 - Indium
@@ -134,3 +138,4 @@ Mods that have a link, originate from an external platform and require additiona
 - Servux*
 - [Sound Categories](https://legacy.curseforge.com/minecraft/mc-mods/sound-categories)
 - TCD Commons*
+- YetAnotherConfigLib
