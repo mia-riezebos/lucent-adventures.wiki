@@ -98,11 +98,12 @@ Mods that have a link, originate from an external platform and require additiona
 
 ### Update necessary
 - *DashLoader*
+- *Cull (Less) Leaves*
+
 
 ### Performance Optimization Mods
 - Chunky*
 - Chunky Border*
-- Cull Less Leaves
 - Entity Culling
 - FerriteCore
 - Indium
