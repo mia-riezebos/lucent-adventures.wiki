@@ -44,10 +44,12 @@ Mods that have a link, originate from an external platform and require additiona
 - Camera Utils
 - Cave Dust
 - Cherished Worlds
+- Concurrent Chunk Management Engine*
 - Continuity
 - Controlling
 - [Damage Tilt](https://www.curseforge.com/minecraft/mc-mods/damage-tilt)
 - Default Options*
+- Dynamic FPS*
 - Eating Animation
 - Effective
 - Enhanced Visuals
@@ -55,9 +57,11 @@ Mods that have a link, originate from an external platform and require additiona
 - Extra Sounds*
 - Falling Leaves
 - Farsight*
+- Fast Load
 - First-person Model
 %%- HerdsPanic*%%
 - Horse Debug Info*
+- ImmediatelyFast
 - Inventory Tabs*
 - InvMove*
 - Iris Shaders

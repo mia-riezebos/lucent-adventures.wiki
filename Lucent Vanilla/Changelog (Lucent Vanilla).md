@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.3-beta
+
+- Added Mods
+	- Concurrent Chunk Management Engine
+	- Dynamic FPS
+	- Fast Load
+	- ImmediatelyFast
+
+
 ## v0.2.2-beta
 
 - Changed Default Options
