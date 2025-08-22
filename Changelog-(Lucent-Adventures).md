@@ -1,94 +1,104 @@
 # Changelog
 
+## v0.1.1-alpha
+
+- Added mods
+  - [Jade Addons](https://modrinth.com/mod/jade-addons-fabric)*
+
 ## v0.1.0-alpha
+
+\* Items marked with a \* require explicit attribution, and thus will be included in ALL abridged mod lists and descriptions for Lucent Adventures.
 
 - Updated configurations
 	- Set BetterDays speed to 0.1 for both day & night, resulting in a 3 hour day-night cycle
+
+---
+
 - Added mods
   - ### Performance & Optimization
-    - Chunky
-    - Clumps
-    - Concurrent Chunk Management Engine (C2ME)
-    - Distant Horizons
-    - Dynamic FPS
-    - Enhanced Block Entities
-    - EntityCulling
-    - Fast Item Frames
-    - Faster Random
-    - FerriteCore
-    - ImmediatelyFast
-    - Lithium
-    - More Culling
-    - Noisium
-    - Packet Fixer
-    - ServerCore
-    - Sodium
-    - Sodium Extra
-    - Spark
-    - Very Many Players
-    - XXL Packets
+    - [Chunky](https://modrinth.com/plugin/chunky)
+    - [Clumps](https://modrinth.com/mod/clumps)
+    - [Concurrent Chunk Management Engine (C2ME)](https://modrinth.com/mod/c2me-fabric)
+    - [Distant Horizons](https://modrinth.com/mod/distanthorizons)
+    - [Dynamic FPS](https://modrinth.com/mod/dynamic-fps)
+    - [Enhanced Block Entities](https://modrinth.com/mod/ebe)
+    - [EntityCulling](https://modrinth.com/mod/entityculling)
+    - [Fast Item Frames](https://modrinth.com/mod/fast-item-frames)
+    - [Faster Random](https://modrinth.com/mod/faster-random)*
+    - [FerriteCore](https://modrinth.com/mod/ferrite-core)
+    - [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast)
+    - [Lithium](https://modrinth.com/mod/lithium)
+    - [More Culling](https://modrinth.com/mod/moreculling)
+    - [Noisium](https://modrinth.com/mod/noisium)
+    - [Packet Fixer](https://modrinth.com/mod/packet-fixer)
+    - [ServerCore](https://modrinth.com/mod/servercore)
+    - [Sodium](https://modrinth.com/mod/sodium)* [LICENSE](https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md)
+    - [Sodium Extra](https://modrinth.com/mod/sodium-extra)
+    - [Spark](https://modrinth.com/mod/spark)
+    - [Very Many Players](https://modrinth.com/mod/vmp-fabric)
+    - [XXL Packets](https://modrinth.com/mod/xxl-packets)
   - ### Quality of Life
-    - Accurate Block Placement
-    - Advancement Screenshot
-    - Allay Upgrades
-    - Animal Feeding Trough
-    - AppleSkin
-    - Armor Statues
-    - Bartering Station
-    - Better Advancements
-    - Better Climbing
-    - BetterEnd Elytra Fix
-    - BetterSafeBed
-    - BetterThanMending
-    - Blasting Plus
-    - Brainier Bees
-    - Call Your Cat
-    - Call Your Dog
-    - Call Your Horse
-    - Call Your Parrot
-    - Camera Utils
-    - Carry On
-    - Cherished Worlds
-    - Collision Fix
-    - Controlling
-    - Convenient Effects
-    - Copper Rails
-    - Craftable Nametags
-    - Craftable Saddles
-    - Craftable Trident
-    - Crawl
-    - Crying Portals
-    - Cubes Without Borders
-    - Cut Through
-    - Death Finder
-    - Diagonal Fences
-    - Diagonal Walls
-    - Diagonal Windows
-    - Dismount Entity
-    - Double Doors
-    - Durability Tooltip
-    - Easy Anvils
-    - Easy Elytra Takeoff
-    - Easy Magic
-    - Easy Shulker Boxes
-    - Economic Villager Trading
-    - Effect Descriptions
-    - Elytra Drag
-    - Elytra Trinket
-    - Grind Enchantments
-    - Hardcover
-    - Held Item Info
-    - Held Item Tooltips
-    - Hopper Gadgetry
-    - Horse Buff
-    - Horse Expert
-    - Hotbar Slot Cycling
-    - Inventory Essentials
-    - Inventory Profiles Next
-    - Inventory Totem
-    - InvMove
-    - Jade
-    - Leave My Bars Alone
+    - [Accurate Block Placement](https://modrinth.com/mod/accurate-block-placement-reborn)
+    - [Advancement Screenshot](https://modrinth.com/mod/advancement-screenshot)*
+    - [Allay Upgrades](https://modrinth.com/datapack/allay_upgrades)*
+    - [Animal Feeding Trough](https://modrinth.com/mod/animal_feeding_trough)
+    - [AppleSkin](https://modrinth.com/mod/appleskin)
+    - [Armor Statues](https://modrinth.com/mod/armor-statues)
+    - [Bartering Station](https://modrinth.com/mod/bartering-station)
+    - [Better Advancements](https://modrinth.com/mod/better-advancements)
+    - [Better Climbing](https://modrinth.com/mod/better-climbing)
+    - [BetterEnd Elytra Fix](https://modrinth.com/mod/betterend-elytra-fix)
+    - [BetterSafeBed](https://modrinth.com/mod/better-safe-bed)
+    - [BetterThanMending](https://modrinth.com/mod/better-than-mending)
+    - [Blasting Plus](https://modrinth.com/datapack/blasting-plus)
+    - [Brainier Bees](https://modrinth.com/mod/brainier-bees)
+    - [Call Your Cat](https://modrinth.com/datapack/call-your-cat)
+    - [Call Your Dog](https://modrinth.com/datapack/call-your-dog)
+    - [Call Your Horse](https://modrinth.com/datapack/call-your-horse)
+    - [Call Your Parrot](https://modrinth.com/datapack/call-your-parrot)
+    - [Camera Utils](https://modrinth.com/mod/camera-utils)*
+    - [Carry On](https://modrinth.com/mod/carry-on)
+    - [Cherished Worlds](https://modrinth.com/mod/cherished-worlds)
+    - [Collision Fix](https://modrinth.com/mod/collision-fix)
+    - [Controlling](https://modrinth.com/mod/controlling)
+    - [Convenient Effects](https://modrinth.com/mod/convenient-effects)
+    - [Copper Rails](https://modrinth.com/mod/copperrails)*
+    - [Craftable Nametags](https://modrinth.com/datapack/craftable-nametag)*
+    - [Craftable Saddles](https://modrinth.com/datapack/craft-saddle)*
+    - [Craftable Trident](https://modrinth.com/datapack/craft-tridents)*
+    - [Crawl](https://modrinth.com/mod/crawl)
+    - [Crying Portals](https://modrinth.com/mod/crying-portals)*
+    - [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders)
+    - [Cut Through](https://modrinth.com/mod/cut-through)
+    - [Death Finder](https://modrinth.com/mod/death-finder)
+    - [Diagonal Fences](https://modrinth.com/mod/diagonal-fences)
+    - [Diagonal Walls](https://modrinth.com/mod/diagonal-walls)
+    - [Diagonal Windows](https://modrinth.com/mod/diagonal-windows)
+    - [Dismount Entity](https://modrinth.com/mod/dismount-entity)
+    - [Double Doors](https://modrinth.com/mod/double-doors)*
+    - [Durability Tooltip](https://modrinth.com/mod/durability-tooltip)*
+    - [Easy Anvils](https://modrinth.com/mod/easy-anvils)
+    - [Easy Elytra Takeoff](https://modrinth.com/mod/easy-elytra-takeoff)*
+    - [Easy Magic](https://modrinth.com/mod/easy-magic)
+    - [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes)
+    - [Economic Villager Trading](https://modrinth.com/mod/economical-villager-trading)
+    - [Effect Insights](https://modrinth.com/mod/effect-insights)
+    - [Elytra Drag](https://modrinth.com/mod/elytra-drag)
+    - [Elytra Trinket](https://modrinth.com/mod/elytra_trinket)
+    - [Grind Enchantments](https://modrinth.com/mod/grind-enchantments)
+    - [Hardcover](https://modrinth.com/mod/hardcover)
+    - [Held Item Info](https://modrinth.com/mod/held-item-info)
+    - [Held Item Tooltips](https://modrinth.com/mod/held-item-tooltips)
+    - [Hopper Gadgetry](https://modrinth.com/mod/hopper-gadgetry)
+    - [Horse Buff](https://modrinth.com/mod/horsebuff)*
+    - [Horse Expert](https://modrinth.com/mod/horse-expert)
+    - [Hotbar Slot Cycling](https://modrinth.com/mod/slot-cycler)
+    - [Inventory Essentials](https://modrinth.com/mod/inventory-essentials)*
+    - [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next)*
+    - [Inventory Totem](https://modrinth.com/mod/inventory-totem)*
+    - [InvMove](https://modrinth.com/mod/invmove)
+    - [Jade*](https://modrinth.com/mod/jade)
+    - [Leave My Bars Alone](https://modrinth.com/mod/leave-my-bars-alone)
     - Leaves Be Gone
     - Mobs Always Drop
     - Mouse Tweaks
