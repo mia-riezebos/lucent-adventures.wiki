@@ -63,6 +63,14 @@
     - Effect Descriptions
     - Elytra Drag
     - Elytra Trinket
+    - Grind Enchantments
+    - Hardcover
+    - Held Item Info
+    - Held Item Tooltips
+    - Hopper Gadgetry
+    - Horse Buff
+    - Horse Expert
+    - Hotbar Slot Cycling
 
   - ### Visuals
     - 3D Skin Layers
@@ -113,6 +121,9 @@
     - Fishing Real
     - Fixed Villager Trades
     - Friends&Foes
+    - Gipples Galore
+    - Hardcore Revival
+    - Illager Invasion
     - #### RPG Series
       - Additional RPG Jewelry
       - Archers
@@ -122,6 +133,7 @@
       - Berserker
       - Elemental Wizards
       - Forcemaster Class
+      - Gazebos
 
   - ### World Generation & Dimensions
     - Better End
@@ -133,6 +145,7 @@
     - Endercon
     - Eternal Nether
     - Explorify
+    - Hearths
     - #### Dungeons and Taverns
       - Dungeons and Taverns
       - Ancient City Overhaul
@@ -150,6 +163,8 @@
     - Completionist's Index
     - Door Knocking
     - Fsit
+    - Handcrafted
+    - Image2Map
 
   - ### UI Tweaks
     - Auto HUD
@@ -206,6 +221,9 @@
     - Fabric Language Kotlin
     - Forge Config API Port
     - Fzzy Config
+    - GeckoLib
+    - GlitchCore
+    - Iceberg
 
 ### Unsorted
 - gazebo-2.0.4+1.21.1.jar
