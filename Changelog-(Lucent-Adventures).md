@@ -14,6 +14,11 @@
     - Fast Item Frames
     - Faster Random
     - FerriteCore
+    - ImmediatelyFast
+    - Lithium
+    - More Culling
+    - Noisium
+    - Packet Fixer
   
   - ### Quality of Life
     - Accurate Block Placement
@@ -71,6 +76,26 @@
     - Horse Buff
     - Horse Expert
     - Hotbar Slot Cycling
+    - Inventory Essentials
+    - Inventory Profiles Next
+    - Inventory Totem
+    - InvMove
+    - Jade
+    - Leave My Bars Alone
+    - Leaves Be Gone
+    - Mobs Always Drop
+    - Mouse Tweaks
+    - No Animals Tempt Delay
+    - Northern Compass
+    - Overflowing Bars
+    - Passive Shield
+    - Peek
+    - Persistent
+    - Pet Protect
+    - PocketWatch
+    - Polymorph
+    - Portable Crafting
+    - Pro Placer
 
   - ### Visuals
     - 3D Skin Layers
@@ -92,6 +117,13 @@
     - Falling Leaves
     - First Person Model
     - Footprint Particle
+    - Iris
+    - LambDynamicLights
+    - Make Bubbles Pop
+    - NotEnoughAnimations
+    - Particle Effects
+    - Particle Rain
+    - Particular
 
   - ### Sounds
     - AmbientSounds
@@ -100,6 +132,8 @@
     - Cool Rain
     - Drip Sounds
     - Dynamic Surroundings (Also a visual tweak)
+    - Immersive Thunder
+    - Presence Footsteps
 
   - ### Gameplay
     - Advanced Netherite
@@ -124,6 +158,15 @@
     - Gipples Galore
     - Hardcore Revival
     - Illager Invasion
+    - Just Hammers
+    - Linked Chests
+    - Lootr
+    - Luna Slimes
+    - Mythic Upgrades
+    - Nether Chested
+    - Nether Portal Spread
+    - Nyf's Spiders
+    - Pufferfish's Skills
     - #### RPG Series
       - Additional RPG Jewelry
       - Archers
@@ -134,7 +177,20 @@
       - Elemental Wizards
       - Forcemaster Class
       - Gazebos
-
+      - Jewelry
+      - More Relics
+      - More RPG Classes
+      - Paladins & Priests
+    - #### Loot & Explore
+      - L&E Archers-Add On
+      - L&E Paladins-Add On
+      - L&E Rogues-Add On
+      - L&E Wizards-Add On
+      - Loot & Explore
+    - #### LevelZ
+      - JobsAddon
+      - LevelZ
+    
   - ### World Generation & Dimensions
     - Better End
     - Better Nether
@@ -156,6 +212,9 @@
       - Pillager Outpost Overhaul
       - Stronghold Overhaul
       - Swamp Hut Overhaul
+    - #### Stardust Labs
+      - Incendium
+      - Nullscape
 
   - ### Miscellaneous
     - Accessories
@@ -165,6 +224,12 @@
     - Fsit
     - Handcrafted
     - Image2Map
+    - Just Mob Heads
+    - Just Player Heads
+    - Legendary Tooltips
+    - Paper Doll
+    - Realistic Bees
+    - Realistic Fire Spread
 
   - ### UI Tweaks
     - Auto HUD
@@ -178,6 +243,12 @@
     - Chat Animation
     - Dynamic Crosshair
     - Food Effect Tooltips
+    - Immersive UI
+    - Mindful Darkness
+    - Mini HUD
+    - Mod Menu
+    - Pick Up Notifier
+    - Raised
 
   - ### Utilities, Tools & Fixes
     - Anticheat
@@ -193,6 +264,17 @@
     - Enchantment Level Language Patch
     - Fast IP Ping
     - Freecam
+    - InvView
+    - Just Enough Items
+    - Ledger
+    - Ledger Databases
+    - Litematica
+    - More Chat History
+    - No Chat Reports
+    - Open Parties and Claims
+    - Paxi
+    - Polymer
+    - Raise Sound Limit Simplified
 
   - ### Libraries & APIs
     - Admiral
@@ -224,113 +306,25 @@
     - GeckoLib
     - GlitchCore
     - Iceberg
+    - Item Interactions
+    - JamLib
+    - LibIPN
+    - LibZ
+    - Lithostitched
+    - M.R.U
+    - MaLiLib
+    - MidnightLib
+    - Moonlight Lib
+    - NeoForge Data Pack Extensions
+    - owo Lib
+    - Placeholder API
+    - playerAnimator
+    - Prism
+    - Puzzles Lib
+    - Ranged Weapon API
 
 ### Unsorted
-- gazebo-2.0.4+1.21.1.jar
-- geckolib-fabric-1.21.1-4.7.6.jar
-- gipples_galore-1.21.1-1.1.1.jar
-- GlitchCore-fabric-1.21.1-2.1.0.0.jar
-- grind-enchantments-4.0.0+1.21.1.jar
-- handcrafted-fabric-1.21.1-4.0.3.jar
-- hardcorerevival-fabric-1.21.1-21.1.8.jar
-- hardcover-3.0.0+1.21.jar
-- Hearths v1.0.4 f12-80.mod.jar
-- held-item-info-1.7.0.jar
-- HeldItemTooltips-v21.1.0-1.21.1-Fabric.jar
-- HopperGadgetry-v21.1.2-1.21.1-Fabric.jar
-- HorseBuff-1.21-2.1.8.jar
-- HorseExpert-v21.1.0-1.21.1-Fabric.jar
-- Iceberg-1.21.1-fabric-1.3.2.jar
-- IllagerInvasion-v21.1.6-1.21.1-Fabric.jar
-- image2map-0.7.1+1.21.jar
-- ImmediatelyFast-Fabric-1.6.6+1.21.1.jar
-- ImmersiveThunder-1.21.1+1.2.2.jar
-- ImmersiveUI-FABRIC-0.3.3+1.21.1.jar
-- Incendium_1.21.x_v5.4.4.jar
-- instantgroup-fabric-1.21.1-1.7.0.jar
-- inventoryessentials-fabric-1.21.1-21.1.4.jar
-- InventoryProfilesNext-fabric-1.21-2.1.11.jar
-- inventorytotem-1.21.1-3.4.jar
-- InvMove-0.9.0+1.21.1-Fabric.jar
-- InvView-1.4.15-1.20.5+.jar
-- iris-fabric-1.8.8+mc1.21.1.jar
-- Jade-1.21.1-Fabric-15.10.2.jar
-- jamlib-fabric-1.3.5+1.21.1.jar
-- jei-1.21.1-fabric-19.22.1.316.jar
-- jewelry-2.0.10+1.21.1.jar
-- jobsaddon-1.2.1.jar
-- just-hammers-fabric-21.1.1.jar
-- justmobheads-1.21.1-8.5.jar
-- justplayerheads-1.21.1-4.2.jar
-- lambdynamiclights-4.1.5+1.21.1.jar
-- LeaveMyBarsAlone-v21.1.2-1.21.1-Fabric.jar
-- LeavesBeGone-v21.1.0-1.21.1-Fabric.jar
-- ledger-1.3.5.jar
-- ledger-databases-1.2.0.jar
-- LegendaryTooltips-1.21.1-fabric-1.5.5.jar
-- levelz-2.0.6.jar
-- libIPN-fabric-1.21-6.5.1.jar
-- libz-1.0.3.jar
-- LinkedChests-v21.1.0-1.21.1-Fabric.jar
-- litematica-fabric-1.21-0.19.59.jar
-- lithium-fabric-0.15.0+mc1.21.1.jar
-- lithostitched-fabric-1.21.1-1.4.11.jar
-- lne_archers-1.0.6-1.21.1.jar
-- lne_paladins-1.0.6-1.21.1.jar
-- lne_rogues-1.0.3-1.21.1.jar
-- lne_wizards-1.0.4-1.21.1.jar
-- loot_n_explore-1.0.13-1.21.1.jar
-- lootr-fabric-1.21-1.10.35.91.jar
-- LuckPerms-Fabric-5.4.140.jar
-- LunaSlimes-1.8.4-Fabric+1.21.1.jar
-- make_bubbles_pop-0.3.0-fabric-mc1.19.4-1.21.jar
-- malilib-fabric-1.21-0.21.9.jar
-- midnightlib-1.7.5-fabric+1.21.1.jar
-- MindfulDarkness-v21.1.0-1.21.1-Fabric.jar
-- minihud-fabric-1.21-0.32.59.jar
-- mobs-always-drop-1.8-1.21.1.jar
-- modmenu-11.0.3.jar
-- moonlight-1.21-2.22.1-fabric.jar
-- more_rpg_classes-2.3.1-1.21.1.jar
-- morechathistory-1.3.1.jar
-- moreculling-fabric-1.21.1-1.0.6.jar
-- more-relics-1.0.2-1.21.1.jar
-- MouseTweaks-fabric-mc1.21-2.26.jar
-- mru-1.0.19+LTS+1.21.1+fabric.jar
-- mythicupgrades-4.2.0+mc1.21.jar
-- NetherChested-v21.1.0-1.21.1-Fabric.jar
-- netherportalspread-1.21.1-8.4.jar
-- noanimaltemptdelay-1.21.1-1.2.jar
-- NoChatReports-FABRIC-1.21.1-v2.9.1.jar
-- noisium-fabric-2.3.0+mc1.21-1.21.1.jar
-- NorthernCompass-Fabric-1.21-1.1.3.jar
-- notenoughanimations-fabric-1.10.1-mc1.21.jar
-- Nullscape_1.21.x_v1.2.13.jar
-- nyfsspiders-fabric-1.21.1-2.3.2.jar
-- OctoLib-FABRIC-0.6.0.3+1.21.jar
-- open-parties-and-claims-fabric-1.21.1-0.25.5.jar
-- OverflowingBars-v21.1.1-1.21.1-Fabric.jar
-- owo-lib-0.12.15.4+1.21.jar
-- packetfixer-3.1.4-1.20.5-1.21.X-merged.jar
-- paladins-2.5.2+1.21.1.jar
-- PaperDoll-v21.1.1-1.21.1-Fabric.jar
-- ParticleEffects-1.0.5+1.21.1.jar
-- particlerain-4.0.0-alpha.3+1.21.1-fabric.jar
-- particular-1.1.2+1.21.jar
-- passiveshield-1.21.1-3.7.jar
-- Paxi-1.21.1-Fabric-5.1.3.jar
-- peek-fabric-1.21.1-1.4.8.jar
-- persistentparrots-1.0+1.21.jar
-- petprotect-1.1.1.jar
-- PickUpNotifier-v21.1.1-1.21.1-Fabric.jar
-- placeholder-api-2.4.2+1.21.jar
-- player-animation-lib-fabric-2.0.1+1.21.1.jar
-- pocketwatch-1.2.0+1.21.jar
-- polymer-bundled-0.9.18+1.21.1.jar
-- polymorph-fabric-1.1.0+1.21.1.jar
-- portable-crafting-3.0.3+1.21.jar
-- PresenceFootsteps-1.11.0+1.21.jar
-- Prism-1.21.1-fabric-1.0.11.jar
+
 - ProPlacer-v21.1.1-1.21.1-Fabric.jar
 - puffish_skills-0.16.5-1.21-fabric.jar
 - PuzzlesLib-v21.1.38-1.21.1-Fabric.jar
