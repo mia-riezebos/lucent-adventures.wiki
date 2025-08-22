@@ -2,6 +2,8 @@
 
 ## v0.1.0-alpha
 
+- Updated configurations
+	- Set BetterDays speed to 0.1 for both day & night, resulting in a 3 hour day-night cycle
 - Added mods
   - ### Performance & Optimization
     - Chunky
@@ -25,7 +27,6 @@
     - Spark
     - Very Many Players
     - XXL Packets
-  
   - ### Quality of Life
     - Accurate Block Placement
     - Advancement Screenshot
@@ -117,7 +118,7 @@
     - Stack to Nearby Chests
     - Tax Free Levels
     - Trading Post
-    - Traveler's Backpack
+    - Traveler’s Backpack
     - Trims Reimagined
     - Trowel
     - Universal Bone Meal
@@ -128,12 +129,11 @@
     - Villager Names
     - Villager Trading Plus
     - Visual Workbench
-    - #### Xaero's
-      - Xaero's Minmap
-      - Xaero's World Map
+    - #### Xaero’s
+      - Xaero’s Minmap
+      - Xaero’s World Map
       - XaeroPlus
       - XaeroZoomout
-
   - ### Visuals
     - 3D Skin Layers
     - Advancement Plaques
@@ -166,10 +166,9 @@
     - Talk Bubbles
     - Tidal
     - Tiny Item Animations
-    - Traveler's Titles
+    - Traveler’s Titles
     - Visuality
     - Wakes
-
   - ### Sounds
     - AmbientSounds
     - AudioPlayer
@@ -191,7 +190,6 @@
     - Sound Physics Remastered
     - Sounds
     - Subtle Effects (Also a visual tweak)
-
   - ### Gameplay
     - Advanced Netherite
     - #### RPG Series
@@ -252,22 +250,21 @@
     - Mythic Upgrades
     - Nether Chested
     - Nether Portal Spread
-    - Nyf's Spiders
-    - Pufferfish's Skills
+    - Nyf’s Spiders
+    - Pufferfish’s Skills
     - Sculk Expansion
     - Serene Seasons
     - Snowy Biomes
     - Snuffles
     - Sword Blocking Mechanics
     - Teeny Tiny Skeletons
-    - Tom's Simple Storage Mod
+    - Tom’s Simple Storage Mod
     - Tough As Nails
     - Withering Heights
-    
   - ### World Generation & Dimensions
     - Better End
     - Better Nether
-    - Biomes O' Plenty
+    - Biomes O’ Plenty
     - Climate Rivers
     - Continents
     - Deeper and Darker
@@ -294,26 +291,25 @@
     - Tectonic
     - The Aether
     - Towns and Towers
-    - #### YUNG's
-      - YUNG's Better Desert Temples
-      - YUNG's Better Dungeons
-      - YUNG's Better End Island
-      - YUNG's Better Jungle Temples
-      - YUNG's Better Mineshafts
-      - YUNG's Better Nether Fortresses
-      - YUNG's Better Ocean Monuments
-      - YUNG's Better Strongholds
-      - YUNG's Better Witch Huts
-      - YUNG's Bridges
-      - YUNG's Cave Biomes
-      - YUNG's Extras
-      - YUNG's Menu Tweaks
-
+    - #### YUNG’s
+      - YUNG’s Better Desert Temples
+      - YUNG’s Better Dungeons
+      - YUNG’s Better End Island
+      - YUNG’s Better Jungle Temples
+      - YUNG’s Better Mineshafts
+      - YUNG’s Better Nether Fortresses
+      - YUNG’s Better Ocean Monuments
+      - YUNG’s Better Strongholds
+      - YUNG’s Better Witch Huts
+      - YUNG’s Bridges
+      - YUNG’s Cave Biomes
+      - YUNG’s Extras
+      - YUNG’s Menu Tweaks
   - ### Miscellaneous
     - Accessories
     - Amendments
     - Capes
-    - Completionist's Index
+    - Completionist’s Index
     - Door Knocking
     - Fsit
     - Handcrafted
@@ -327,14 +323,13 @@
     - Sit
     - Sooty Chimneys
     - Soul Candles
-    - Soul Fire'd
+    - Soul Fire’d
     - Stoneworks
     - Straw Statues
     - Supplementaries
     - Tooltip Rareness
     - Trinkets
     - Villager Hats
-
   - ### UI Tweaks
     - Auto HUD
     - Beautified Chat Client
@@ -357,7 +352,6 @@
     - Status Effect Bars
     - Stylish Effects
     - Tooltip Scroll
-
   - ### Utilities, Tools & Fixes
     - Anticheat
     - AntiXray
@@ -383,7 +377,7 @@
     - Paxi
     - Polymer
     - Raise Sound Limit Simplified
-    - Reese's Sodium Options
+    - Reese’s Sodium Options
     - Replay Mod
     - Resource Pack Overrides
     - SeedGuard
@@ -396,7 +390,6 @@
     - Vanish
     - WorldEdit
     - Yeetus Experimentus
-
   - ### Libraries & APIs
     - Admiral
     - Architectury
@@ -449,22 +442,23 @@
     - Spell Engine
     - Spell Power Attribute
     - Structure Pool API
-    - SuperMartijn642's Config Lib
+    - SuperMartijn642‘s Config Lib
     - TCD Commons API
     - TerraBlender
     - UniLib
     - WorldWeaver
     - YetAnotherConfigLib
-    - YUNG's API
+    - YUNG’s API
+
+---
 
 - Added resource packs
-
-  - #### Fresh Animations
+  - ### Fresh Animations
     - Fresh Animations
     - Fresh Moves
     - FA+Objects
     - EFA
-  - #### Excalibur
+  - ### Excalibur
     - Aether Excalibur Support
     - Excalibur Clarent
     - Excalibur Amendments
@@ -474,14 +468,15 @@
     - Excalibur Jei Support
     - Excalibur Netherite Horse Armor
     - Excalibur Supplementaries
-    - Excalibur Tom's Simple Storage
+    - Excalibur Tom’s Simple Storage
     - Excalibur
   - Alacrity
   - Animated Doors
   - Ashen
 
-- Added shader packs
+---
 
+- Added shader packs
   - Bliss
   - BSL
   - Hysteria
