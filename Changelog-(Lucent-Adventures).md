@@ -202,28 +202,28 @@
     - [Sounds](https://modrinth.com/mod/sound)*
     - [Subtle Effects (Also a visual tweak)](https://modrinth.com/mod/subtle-effects)*
   - ### Gameplay
-    - Advanced Netherite
+    - [Advanced Netherite](https://modrinth.com/mod/advanced-netherite)* [LICENSE](https://github.com/Autovw/AdvancedNetherite/blob/1.18.2-forge/LICENSE)
     - #### RPG Series
-      - Additional RPG Jewelry
-      - Archers
-      - Archers Expansion
-      - Armory
-      - Arsenal
-      - Berserker
-      - Elemental Wizards
-      - Forcemaster Class
-      - Gazebos
-      - Jewelry
-      - More Relics
-      - More RPG Classes
-      - Paladins & Priests
-      - Relics
-      - Rogues & Warriors
-      - Runes
-      - Skill Tree
-      - Village Taverns
-      - Witcher Class
-      - Wizards
+      - [Additional RPG Jewelry](https://modrinth.com/mod/additional-rpg-jewelry)
+      - [Archers](https://modrinth.com/mod/archers)*
+      - [Archers Expansion](https://modrinth.com/mod/archers-expansion)
+      - [Armory](https://modrinth.com/mod/the-armory)
+      - [Arsenal](https://modrinth.com/mod/arsenal-rpg-series)*
+      - [Berserker](https://modrinth.com/mod/berserker-rpg-class)* [LICENSE](https://github.com/ProfessorFichte/Berserker/blob/1.21.1/LICENSE)
+      - [Elemental Wizards](https://modrinth.com/mod/elemental-wizards-rpg)
+      - [Forcemaster Class](https://modrinth.com/mod/forcemaster-rpg-class)*
+      - [Gazebos](https://modrinth.com/mod/gazebos)*
+      - [Jewelry](https://modrinth.com/mod/jewelry)*
+      - [More Relics](https://modrinth.com/mod/more-relics-rpg)*
+      - [More RPG Classes](https://modrinth.com/mod/more-rpg-classes)
+      - [Paladins & Priests](https://modrinth.com/mod/paladins-and-priests)*
+      - [Relics](https://modrinth.com/mod/relics-rpg)*
+      - [Rogues & Warriors](https://modrinth.com/mod/rogues-and-warriors)*
+      - [Runes](https://modrinth.com/mod/runes)*
+      - [Skill Tree](https://modrinth.com/mod/skill-tree)*
+      - [Village Taverns](https://modrinth.com/mod/village-taverns)*
+      - [Witcher Class](https://modrinth.com/mod/witcher-rpg-class)
+      - [Wizards](https://modrinth.com/mod/wizards)*
     - Air Hop
     - Better Combat
     - BetterDays
