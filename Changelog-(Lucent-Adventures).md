@@ -1,3 +1,4 @@
+
 # Changelog
 
 ## v0.1.0-alpha
@@ -23,6 +24,8 @@
     - Sodium
     - Sodium Extra
     - Spark
+    - Very Many Players
+    - XXL Packets
   
   - ### Quality of Life
     - Accurate Block Placement
@@ -118,6 +121,19 @@
     - Traveler's Backpack
     - Trims Reimagined
     - Trowel
+    - Universal Bone Meal
+    - Universal Enchants
+    - Universal Ores
+    - Vanilla Refresh
+    - Villager Converting
+    - Villager Names
+    - Villager Trading Plus
+    - Visual Workbench
+    - #### Xaero's
+      - Xaero's Minmap
+      - Xaero's World Map
+      - XaeroPlus
+      - XaeroZoomout
 
   - ### Visuals
     - 3D Skin Layers
@@ -152,6 +168,8 @@
     - Tidal
     - Tiny Item Animations
     - Traveler's Titles
+    - Visuality
+    - Wakes
 
   - ### Sounds
     - AmbientSounds
@@ -167,7 +185,10 @@
       - Simple Voice Chat Enhanced Groups
       - Simple Voice Chat Global Spectator
       - Simple Voice Chat Radio
-      - Soundboard Core
+      - Voice Chat Interaction
+      - Voice Chat Soundboard
+      - Voice Messages
+      - Wiretap
     - Sound Physics Remastered
     - Sounds
     - Subtle Effects (Also a visual tweak)
@@ -192,6 +213,9 @@
       - Rogues & Warriors
       - Runes
       - Skill Tree
+      - Village Taverns
+      - Witcher Class
+      - Wizards
     - Air Hop
     - Better Combat
     - BetterDays
@@ -239,6 +263,7 @@
     - Teeny Tiny Skeletons
     - Tom's Simple Storage Mod
     - Tough As Nails
+    - Withering Heights
     
   - ### World Generation & Dimensions
     - Better End
@@ -249,14 +274,14 @@
     - Deeper and Darker
     - #### Dungeons and Taverns
       - Dungeons and Taverns
-      - ... Ancient City Overhaul
-      - ... Desert Temple Replacement
-      - ... Jungle Temple Replacement
-      - ... Nether Fortress Overhaul
-      - ... Ocean Monument Replacement
-      - ... Pillager Outpost Overhaul
-      - ... Stronghold Overhaul
-      - ... Swamp Hut Overhaul
+      - … Ancient City Overhaul
+      - … Desert Temple Replacement
+      - … Jungle Temple Replacement
+      - … Nether Fortress Overhaul
+      - … Ocean Monument Replacement
+      - … Pillager Outpost Overhaul
+      - … Stronghold Overhaul
+      - … Swamp Hut Overhaul
     - Endercon
     - Eternal Nether
     - Explorify
@@ -270,6 +295,20 @@
     - Tectonic
     - The Aether
     - Towns and Towers
+    - #### YUNG's
+      - YUNG's Better Desert Temples
+      - YUNG's Better Dungeons
+      - YUNG's Better End Island
+      - YUNG's Better Jungle Temples
+      - YUNG's Better Mineshafts
+      - YUNG's Better Nether Fortresses
+      - YUNG's Better Ocean Monuments
+      - YUNG's Better Strongholds
+      - YUNG's Better Witch Huts
+      - YUNG's Bridges
+      - YUNG's Cave Biomes
+      - YUNG's Extras
+      - YUNG's Menu Tweaks
 
   - ### Miscellaneous
     - Accessories
@@ -295,6 +334,7 @@
     - Supplementaries
     - Tooltip Rareness
     - Trinkets
+    - Villager Hats
 
   - ### UI Tweaks
     - Auto HUD
@@ -354,6 +394,9 @@
     - SkinShuffle
     - Snapper
     - Tag Tooltips
+    - Vanish
+    - WorldEdit
+    - Yeetus Experimentus
 
   - ### Libraries & APIs
     - Admiral
@@ -411,69 +454,34 @@
     - TCD Commons API
     - TerraBlender
     - UniLib
+    - WorldWeaver
+    - YetAnotherConfigLib
+    - YUNG's API
 
-### Unsorted
+- Added resource packs
 
-- UniLib-1.1.1+1.21.1-fabric.jar
-- universal_ores-v1.6.1.jar
-- UniversalBoneMeal-v21.1.0-1.21.1-Fabric.jar
-- UniversalEnchants-v21.1.6-1.21.1-Fabric.jar
-- vanilla-refresh-1.4.26_1.21.jar
-- vanish-1.5.20+1.21.1.jar
-- vcinteraction-fabric-1.21.1-1.0.8.jar
-- village_taverns-1.0.6+1.21.1.jar
-- villagerconverting-1.5.0+1.21.jar
-- villager-hats-1.7.2+1.21.jar
-- villagernames-1.21.1-8.2.jar
-- villager-trading-plus-1.1+1.21.jar
-- visuality-0.7.7+1.21.jar
-- VisualWorkbench-v21.1.1-1.21.1-Fabric.jar
-- vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar
-- voicechat-discord-fabric-3.0.11.jar
-- voicechat-fabric-1.21.1-2.5.35.jar
-- voicemessages-fabric-1.0.8-1.21.1.jar
-- wakes-0.4.1+1.21.1.jar
-- wiretap-1.3.0+1.21.1.fabric.jar
-- witcher-class-mod-2.5.0-1.21.1.jar
-- withering-heights-v1.1b.jar
-- wizards-2.5.1+1.21.1.jar
-- worldedit-mod-7.3.8.jar
-- worldweaver-21.0.13.jar
-- XaeroPlus-2.28.0+fabric-1.21.1-WM1.39.12-MM25.2.10.jar
-- Xaeros_Minimap_25.2.10_Fabric_1.21.jar
-- XaerosWorldMap_1.39.12_Fabric_1.21.jar
-- XaeroZoomout-Fabric-1.21-2.0.0.jar
-- xlpackets-1.0.5-1.21.jar
-- yeetusexperimentus-fabric-87.0.0.jar
-- yet_another_config_lib_v3-3.7.1+1.21.1-fabric.jar
-- YungsApi-1.21.1-Fabric-5.1.6.jar
-- YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar
-- YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar
-- YungsBetterEndIsland-1.21.1-Fabric-3.1.2.jar
-- YungsBetterJungleTemples-1.21.1-Fabric-3.1.2.jar
-- YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar
-- YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar
-- YungsBetterOceanMonuments-1.21.1-Fabric-4.1.2.jar
-- YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar
-- YungsBetterWitchHuts-1.21.1-Fabric-4.1.1.jar
-- YungsBridges-1.21.1-Fabric-5.1.1.jar
-- YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar
-- YungsExtras-1.21.1-Fabric-5.1.1.jar
-- YungsMenuTweaks-1.21.1-Fabric-2.1.2.jar
-- accurate-block-placement-1.3.9-mc1.20.5-1.21.1.jar
-- additional_rpg_jewelry-2.1.0-1.21.1.jar
-- advancednetherite-fabric-2.3.0-1.21.1.jar
-- AdvancementPlaques-1.21.1-fabric-1.6.8.jar
-- advancementscreenshot-1.21.1-5.0.jar
-- aether-1.21.1-1.5.9-fabric.jar
-- AirHop-v21.1.0-1.21.1-Fabric.jar
-- allay_upgrades-2.3.jar
-- AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar
-- AmbientSounds_FABRIC_v6.2.0_mc1.21.1.jar
-- amendments-1.21-2.0.3-fabric.jar
-- animal_feeding_trough-1.1.2+1.21.1.jar
-- animated-doors-1.21.jar
-- anticheat-1.0.0.jar
-- antixray-fabric-1.4.6+1.21.1.jar
-- appleskin-fabric-mc1.21-3.0.6.jar
-- archers-2.5.1+1.21.1.jar
+  - #### Fresh Animations
+    - Fresh Animations
+    - Fresh Moves
+    - FA+Objects
+    - EFA
+  - #### Excalibur
+    - Aether Excalibur Support
+    - Excalibur Clarent
+    - Excalibur Amendments
+    - Excalibur AppleSkin Addon
+    - Excalibur FriendsFoes
+    - Excalibur Illager Invasion
+    - Excalibur Jei Support
+    - Excalibur Netherite Horse Armor
+    - Excalibur Supplementaries
+    - Excalibur Tom's Simple Storage
+    - Excalibur
+  - Alacrity
+  - Animated Doors
+  - Ashen
+
+ViaFabricPlus conflicts with Legendary Tooltips
+
+Do NOT update your mods:
+- Most recent version of BetterEnd is NOT compatible with the most recent version of Sodium.
