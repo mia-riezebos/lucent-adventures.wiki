@@ -1,0 +1,471 @@
+# Changelog
+
+## v0.1.0-alpha
+
+- Added mods
+  - ### Performance & Optimization
+    - Chunky
+    - Clumps
+    - Concurrent Chunk Management Engine (C2ME)
+    - Distant Horizons
+    - Dynamic FPS
+    - Enhanced Block Entities
+    - EntityCulling
+    - Fast Item Frames
+    - Faster Random
+    - FerriteCore
+  
+  - ### Quality of Life
+    - Accurate Block Placement
+    - Advancement Screenshot
+    - Allay Upgrades
+    - Animal Feeding Trough
+    - AppleSkin
+    - Armor Statues
+    - Bartering Station
+    - Better Advancements
+    - Better Climbing
+    - BetterEnd Elytra Fix
+    - BetterSafeBed
+    - BetterThanMending
+    - Blasting Plus
+    - Brainier Bees
+    - Call Your Cat
+    - Call Your Dog
+    - Call Your Horse
+    - Call Your Parrot
+    - Camera Utils
+    - Carry On
+    - Cherished Worlds
+    - Collision Fix
+    - Controlling
+    - Convenient Effects
+    - Copper Rails
+    - Craftable Nametags
+    - Craftable Saddles
+    - Craftable Trident
+    - Crawl
+    - Crying Portals
+    - Cubes Without Borders
+    - Cut Through
+    - Death Finder
+    - Diagonal Fences
+    - Diagonal Walls
+    - Diagonal Windows
+    - Dismount Entity
+    - Double Doors
+    - Durability Tooltip
+    - Easy Anvils
+    - Easy Elytra Takeoff
+    - Easy Magic
+    - Easy Shulker Boxes
+    - Economic Villager Trading
+    - Effect Descriptions
+    - Elytra Drag
+    - Elytra Trinket
+
+  - ### Visuals
+    - 3D Skin Layers
+    - Advancement Plaques
+    - AmbientEnvironment
+    - Animated Doors
+    - Bedrock Inventory Animations
+    - Better Animations
+    - Better Third Person
+    - Camera Overhaul
+    - Continuity
+    - Dyed Flames
+    - Dynamic Surroundings (Also an audio tweak)
+    - Eating Animation
+    - Effective
+    - Elytra Physics
+    - EnhancedVisuals
+    - Explosive Enhancement
+    - Falling Leaves
+    - First Person Model
+    - Footprint Particle
+
+  - ### Sounds
+    - AmbientSounds
+    - AudioPlayer
+    - Auditory
+    - Cool Rain
+    - Drip Sounds
+    - Dynamic Surroundings (Also a visual tweak)
+
+  - ### Gameplay
+    - Advanced Netherite
+    - Air Hop
+    - Amendments
+    - Better Combat
+    - BetterDays
+    - Block Runner
+    - Bosses of Mass Destruction
+    - Chunky Border
+    - Combat Roll
+    - Echo Chest
+    - Enchanting Infuser
+    - Enchantment Lore
+    - Enchantment Level Break
+    - Enchantments Encore
+    - Ender Zoology
+    - Enhanced Celestials
+    - Fishing Real
+    - Fixed Villager Trades
+    - Friends&Foes
+    - #### RPG Series
+      - Additional RPG Jewelry
+      - Archers
+      - Archers Expansion
+      - Armory
+      - Arsenal
+      - Berserker
+      - Elemental Wizards
+      - Forcemaster Class
+
+  - ### World Generation & Dimensions
+    - Better End
+    - Better Nether
+    - Biomes O' Plenty
+    - Climate Rivers
+    - Continents
+    - Deeper and Darker
+    - Endercon
+    - Eternal Nether
+    - Explorify
+    - #### Dungeons and Taverns
+      - Dungeons and Taverns
+      - Ancient City Overhaul
+      - Desert Temple Replacement
+      - Jungle Temple Replacement
+      - Nether Fortress Overhaul
+      - Ocean Monument Replacement
+      - Pillager Outpost Overhaul
+      - Stronghold Overhaul
+      - Swamp Hut Overhaul
+
+  - ### Miscellaneous
+    - Accessories
+    - Capes
+    - Completionist's Index
+    - Door Knocking
+    - Fsit
+
+  - ### UI Tweaks
+    - Auto HUD
+    - Beautified Chat Client
+    - Better Mount HUD
+    - Better Statistics Screen
+    - Better Tab
+    - BetterF3
+    - Blur+
+    - Chat Heads
+    - Chat Animation
+    - Dynamic Crosshair
+    - Food Effect Tooltips
+
+  - ### Utilities, Tools & Fixes
+    - Anticheat
+    - AntiXray
+    - Beautified Chat Server
+    - Bobby
+    - Carpet
+    - Chat Patches
+    - Client Tweaks
+    - CraftPresence
+    - Delete Worlds to Trash
+    - Dynmap
+    - Enchantment Level Language Patch
+    - Fast IP Ping
+    - Freecam
+
+  - ### Libraries & APIs
+    - Admiral
+    - Architectury
+    - AzureLib Armor
+    - Bad Packets
+    - Balm
+    - BCLib
+    - Biolith
+    - Bundle API
+    - Cardinal Components API
+    - CICADA
+    - Cloth Config API
+    - Cobweb
+    - Codec config API
+    - Collective
+    - Configured Defaults
+    - CorgiLib
+    - CreativeCore
+    - Cristel Lib
+    - Custom Portal Api* (Internal - Aether)
+    - Diagonal Blocks
+    - Entity Model Features (EMF)
+    - Entity Texture Features (ETF)
+    - Fabric API
+    - Fabric Language Kotlin
+    - Forge Config API Port
+    - Fzzy Config
+
+### Unsorted
+- gazebo-2.0.4+1.21.1.jar
+- geckolib-fabric-1.21.1-4.7.6.jar
+- gipples_galore-1.21.1-1.1.1.jar
+- GlitchCore-fabric-1.21.1-2.1.0.0.jar
+- grind-enchantments-4.0.0+1.21.1.jar
+- handcrafted-fabric-1.21.1-4.0.3.jar
+- hardcorerevival-fabric-1.21.1-21.1.8.jar
+- hardcover-3.0.0+1.21.jar
+- Hearths v1.0.4 f12-80.mod.jar
+- held-item-info-1.7.0.jar
+- HeldItemTooltips-v21.1.0-1.21.1-Fabric.jar
+- HopperGadgetry-v21.1.2-1.21.1-Fabric.jar
+- HorseBuff-1.21-2.1.8.jar
+- HorseExpert-v21.1.0-1.21.1-Fabric.jar
+- Iceberg-1.21.1-fabric-1.3.2.jar
+- IllagerInvasion-v21.1.6-1.21.1-Fabric.jar
+- image2map-0.7.1+1.21.jar
+- ImmediatelyFast-Fabric-1.6.6+1.21.1.jar
+- ImmersiveThunder-1.21.1+1.2.2.jar
+- ImmersiveUI-FABRIC-0.3.3+1.21.1.jar
+- Incendium_1.21.x_v5.4.4.jar
+- instantgroup-fabric-1.21.1-1.7.0.jar
+- inventoryessentials-fabric-1.21.1-21.1.4.jar
+- InventoryProfilesNext-fabric-1.21-2.1.11.jar
+- inventorytotem-1.21.1-3.4.jar
+- InvMove-0.9.0+1.21.1-Fabric.jar
+- InvView-1.4.15-1.20.5+.jar
+- iris-fabric-1.8.8+mc1.21.1.jar
+- Jade-1.21.1-Fabric-15.10.2.jar
+- jamlib-fabric-1.3.5+1.21.1.jar
+- jei-1.21.1-fabric-19.22.1.316.jar
+- jewelry-2.0.10+1.21.1.jar
+- jobsaddon-1.2.1.jar
+- just-hammers-fabric-21.1.1.jar
+- justmobheads-1.21.1-8.5.jar
+- justplayerheads-1.21.1-4.2.jar
+- lambdynamiclights-4.1.5+1.21.1.jar
+- LeaveMyBarsAlone-v21.1.2-1.21.1-Fabric.jar
+- LeavesBeGone-v21.1.0-1.21.1-Fabric.jar
+- ledger-1.3.5.jar
+- ledger-databases-1.2.0.jar
+- LegendaryTooltips-1.21.1-fabric-1.5.5.jar
+- levelz-2.0.6.jar
+- libIPN-fabric-1.21-6.5.1.jar
+- libz-1.0.3.jar
+- LinkedChests-v21.1.0-1.21.1-Fabric.jar
+- litematica-fabric-1.21-0.19.59.jar
+- lithium-fabric-0.15.0+mc1.21.1.jar
+- lithostitched-fabric-1.21.1-1.4.11.jar
+- lne_archers-1.0.6-1.21.1.jar
+- lne_paladins-1.0.6-1.21.1.jar
+- lne_rogues-1.0.3-1.21.1.jar
+- lne_wizards-1.0.4-1.21.1.jar
+- loot_n_explore-1.0.13-1.21.1.jar
+- lootr-fabric-1.21-1.10.35.91.jar
+- LuckPerms-Fabric-5.4.140.jar
+- LunaSlimes-1.8.4-Fabric+1.21.1.jar
+- make_bubbles_pop-0.3.0-fabric-mc1.19.4-1.21.jar
+- malilib-fabric-1.21-0.21.9.jar
+- midnightlib-1.7.5-fabric+1.21.1.jar
+- MindfulDarkness-v21.1.0-1.21.1-Fabric.jar
+- minihud-fabric-1.21-0.32.59.jar
+- mobs-always-drop-1.8-1.21.1.jar
+- modmenu-11.0.3.jar
+- moonlight-1.21-2.22.1-fabric.jar
+- more_rpg_classes-2.3.1-1.21.1.jar
+- morechathistory-1.3.1.jar
+- moreculling-fabric-1.21.1-1.0.6.jar
+- more-relics-1.0.2-1.21.1.jar
+- MouseTweaks-fabric-mc1.21-2.26.jar
+- mru-1.0.19+LTS+1.21.1+fabric.jar
+- mythicupgrades-4.2.0+mc1.21.jar
+- NetherChested-v21.1.0-1.21.1-Fabric.jar
+- netherportalspread-1.21.1-8.4.jar
+- noanimaltemptdelay-1.21.1-1.2.jar
+- NoChatReports-FABRIC-1.21.1-v2.9.1.jar
+- noisium-fabric-2.3.0+mc1.21-1.21.1.jar
+- NorthernCompass-Fabric-1.21-1.1.3.jar
+- notenoughanimations-fabric-1.10.1-mc1.21.jar
+- Nullscape_1.21.x_v1.2.13.jar
+- nyfsspiders-fabric-1.21.1-2.3.2.jar
+- OctoLib-FABRIC-0.6.0.3+1.21.jar
+- open-parties-and-claims-fabric-1.21.1-0.25.5.jar
+- OverflowingBars-v21.1.1-1.21.1-Fabric.jar
+- owo-lib-0.12.15.4+1.21.jar
+- packetfixer-3.1.4-1.20.5-1.21.X-merged.jar
+- paladins-2.5.2+1.21.1.jar
+- PaperDoll-v21.1.1-1.21.1-Fabric.jar
+- ParticleEffects-1.0.5+1.21.1.jar
+- particlerain-4.0.0-alpha.3+1.21.1-fabric.jar
+- particular-1.1.2+1.21.jar
+- passiveshield-1.21.1-3.7.jar
+- Paxi-1.21.1-Fabric-5.1.3.jar
+- peek-fabric-1.21.1-1.4.8.jar
+- persistentparrots-1.0+1.21.jar
+- petprotect-1.1.1.jar
+- PickUpNotifier-v21.1.1-1.21.1-Fabric.jar
+- placeholder-api-2.4.2+1.21.jar
+- player-animation-lib-fabric-2.0.1+1.21.1.jar
+- pocketwatch-1.2.0+1.21.jar
+- polymer-bundled-0.9.18+1.21.1.jar
+- polymorph-fabric-1.1.0+1.21.1.jar
+- portable-crafting-3.0.3+1.21.jar
+- PresenceFootsteps-1.11.0+1.21.jar
+- Prism-1.21.1-fabric-1.0.11.jar
+- ProPlacer-v21.1.1-1.21.1-Fabric.jar
+- puffish_skills-0.16.5-1.21-fabric.jar
+- PuzzlesLib-v21.1.38-1.21.1-Fabric.jar
+- radio-1.1.1+1.20.6.fabric.jar
+- raised-fabric-1.21.1-5.0.1.jar
+- ranged_weapon_api-2.1.1+1.21.1.jar
+- realisticbees-1.21.1-4.2.jar
+- realisticfirespread-1.21-r1.jar
+- recipetweaks-1.3.jar
+- redstonepen-1.21.1-fabric-1.11.43.jar
+- reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar
+- reimagined-trims-1.1.1.jar
+- relics-1.0.7+1.21.1.jar
+- replaymod-1.21-2.6.23.jar
+- resourcefullib-fabric-1.21-3.0.12.jar
+- ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar
+- RespawningAnimals-v21.1.2-1.21.1-Fabric.jar
+- respawningshulkers-1.21.1-4.1.jar
+- rightclickharvest-fabric-4.5.3+1.21.1.jar
+- rogues-2.5.2+1.21.1.jar
+- rotten-flesh-leather-v1.0.1.jar
+- rpgseriescompatlevelz-1.0.0.jar
+- rsls-1.1.9.jar
+- runes-1.1.3+1.21.1.jar
+- sculk-expansion-1.3.3.jar
+- Searchables-fabric-1.21.1-1.0.2.jar
+- seedguard+1.20.5-rc3-1.0.1.jar
+- separatedleaves-2.6.1-fabric-1.21.1.jar
+- SereneSeasons-fabric-1.21.1-10.1.0.1.jar
+- servercore-fabric-1.5.10+1.21.1.jar
+- ServerReplay-1.2.10+mc1.21.1.jar
+- servux-fabric-1.21-0.3.14.jar
+- ShieldAPI-2.0.2+1.21.1.jar
+- shifting-wares-2.2.3+1.21.jar
+- show-me-your-skin-1.11.3+1.21.jar
+- shulkerboxtooltip-fabric-5.1.6+1.21.1.jar
+- simplechatbridge-1.0.3+mc1.21.1.jar
+- sit-1.21-28.jar
+- SkeletonAIFix-v21.1.1-1.21.1-Fabric.jar
+- skill_tree_rpgs-1.1.0+1.21.1.jar
+- skinlayers3d-fabric-1.9.0-mc1.21.jar
+- skinrestorer-2.4.3+1.21-fabric.jar
+- SkinShuffle-2.9.1+1.21.jar
+- SlotCycler-v21.1.1-1.21.1-Fabric.jar
+- SmoothScrollingRefurbished+1.21-1.1.4.jar
+- snapper-1.1+1.21.1.jar
+- snuffles-1.3.0+1.21.1.jar
+- sodium-extra-fabric-0.6.0+mc1.21.1.jar
+- sodium-fabric-0.6.9+mc1.21.1.jar
+- sootychimneys-fabric-1.3.2.jar
+- SoulCandles-1.2.1+mc1.21.jar
+- soul-fire-d-fabric-1.21-5.1.6.jar
+- sound-physics-remastered-fabric-1.21.1-1.4.15.jar
+- sounds-2.4.13.1+lts+1.21.1+fabric.jar
+- spark-1.10.109-fabric.jar
+- spectator-chat-1.0.0-beta.1.jar
+- spell_engine-1.7.1+1.21.1.jar
+- spell_power-1.3.0+1.21.1.jar
+- stackrefill-1.21.1-4.9.jar
+- stack-to-nearby-chests-mc1.21.1-0.5.10.jar
+- status-effect-bars-1.0.6.jar
+- Stoneworks-v21.1.0-1.21.1-Fabric.jar
+- StrawStatues-v21.1.0-1.21.1-Fabric.jar
+- Structory_1.21.x_v1.3.11.jar
+- Structory_Towers_1.21.x_v1.0.13.jar
+- structure_pool_api-1.1.3+1.21.1.jar
+- StylishEffects-v21.1.1-1.21.1-Fabric.jar
+- SubtleEffects-fabric-1.21.1-1.12.1.jar
+- supermartijn642configlib-1.1.8-fabric-mc1.21.jar
+- supplementaries-1.21-3.4.9-fabric.jar
+- svc-soundboard-0.7.2+1.21.jar
+- SwordBlockingMechanics-v21.1.1-1.21.1-Fabric.jar
+- t_and_t-neoforge-fabric-1.13.2.jar
+- tagtooltips-fabric-1.21.1-1.2.0.jar
+- talkbubbles-1.0.8.jar
+- TaxFreeLevels-1.4.7-fabric-1.21.1.jar
+- tcdcommons-3.12.7+fabric-1.21.jar
+- tectonic-3.0.12-fabric-1.21.1.jar
+- TerraBlender-fabric-1.21.1-4.1.0.8.jar
+- Terralith_1.21.x_v2.5.8.jar
+- tia-fabric-1.21-1.2.1.jar
+- tidal-0.0.2-beta.jar
+- TinySkeletons-v21.1.0-1.21.1-Fabric.jar
+- toms_storage_fabric-1.21-2.2.2.jar
+- tooltiprareness-1.0.9.jar
+- tooltip-scroll-1.4.0+1.21.jar
+- ToughAsNails-fabric-1.21.1-10.1.0.13.jar
+- TradingPost-v21.1.0-1.21.1-Fabric.jar
+- travelersbackpack-fabric-1.21.1-10.1.24.jar
+- TravelersTitles-1.21.1-Fabric-5.1.3.jar
+- trimsreimagined-1.0.0.jar
+- trinkets-3.10.0.jar
+- trowel-1.4.0.jar
+- UniLib-1.1.1+1.21.1-fabric.jar
+- universal_ores-v1.6.1.jar
+- UniversalBoneMeal-v21.1.0-1.21.1-Fabric.jar
+- UniversalEnchants-v21.1.6-1.21.1-Fabric.jar
+- vanilla-refresh-1.4.26_1.21.jar
+- vanish-1.5.20+1.21.1.jar
+- vcinteraction-fabric-1.21.1-1.0.8.jar
+- village_taverns-1.0.6+1.21.1.jar
+- villagerconverting-1.5.0+1.21.jar
+- villager-hats-1.7.2+1.21.jar
+- villagernames-1.21.1-8.2.jar
+- villager-trading-plus-1.1+1.21.jar
+- visuality-0.7.7+1.21.jar
+- VisualWorkbench-v21.1.1-1.21.1-Fabric.jar
+- vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar
+- voicechat-discord-fabric-3.0.11.jar
+- voicechat-fabric-1.21.1-2.5.35.jar
+- voicemessages-fabric-1.0.8-1.21.1.jar
+- wakes-0.4.1+1.21.1.jar
+- wiretap-1.3.0+1.21.1.fabric.jar
+- witcher-class-mod-2.5.0-1.21.1.jar
+- withering-heights-v1.1b.jar
+- wizards-2.5.1+1.21.1.jar
+- worldedit-mod-7.3.8.jar
+- worldweaver-21.0.13.jar
+- XaeroPlus-2.28.0+fabric-1.21.1-WM1.39.12-MM25.2.10.jar
+- Xaeros_Minimap_25.2.10_Fabric_1.21.jar
+- XaerosWorldMap_1.39.12_Fabric_1.21.jar
+- XaeroZoomout-Fabric-1.21-2.0.0.jar
+- xlpackets-1.0.5-1.21.jar
+- yeetusexperimentus-fabric-87.0.0.jar
+- yet_another_config_lib_v3-3.7.1+1.21.1-fabric.jar
+- YungsApi-1.21.1-Fabric-5.1.6.jar
+- YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar
+- YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar
+- YungsBetterEndIsland-1.21.1-Fabric-3.1.2.jar
+- YungsBetterJungleTemples-1.21.1-Fabric-3.1.2.jar
+- YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar
+- YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar
+- YungsBetterOceanMonuments-1.21.1-Fabric-4.1.2.jar
+- YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar
+- YungsBetterWitchHuts-1.21.1-Fabric-4.1.1.jar
+- YungsBridges-1.21.1-Fabric-5.1.1.jar
+- YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar
+- YungsExtras-1.21.1-Fabric-5.1.1.jar
+- YungsMenuTweaks-1.21.1-Fabric-2.1.2.jar
+- accurate-block-placement-1.3.9-mc1.20.5-1.21.1.jar
+- additional_rpg_jewelry-2.1.0-1.21.1.jar
+- advancednetherite-fabric-2.3.0-1.21.1.jar
+- AdvancementPlaques-1.21.1-fabric-1.6.8.jar
+- advancementscreenshot-1.21.1-5.0.jar
+- aether-1.21.1-1.5.9-fabric.jar
+- AirHop-v21.1.0-1.21.1-Fabric.jar
+- allay_upgrades-2.3.jar
+- AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar
+- AmbientSounds_FABRIC_v6.2.0_mc1.21.1.jar
+- amendments-1.21-2.0.3-fabric.jar
+- animal_feeding_trough-1.1.2+1.21.1.jar
+- animated-doors-1.21.jar
+- anticheat-1.0.0.jar
+- antixray-fabric-1.4.6+1.21.1.jar
+- appleskin-fabric-mc1.21-3.0.6.jar
+- archers-2.5.1+1.21.1.jar
