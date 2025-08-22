@@ -19,6 +19,10 @@
     - More Culling
     - Noisium
     - Packet Fixer
+    - ServerCore
+    - Sodium
+    - Sodium Extra
+    - Spark
   
   - ### Quality of Life
     - Accurate Block Placement
@@ -96,6 +100,24 @@
     - Polymorph
     - Portable Crafting
     - Pro Placer
+    - Recipe Tweaks
+    - Redstone Pen
+    - Reimagined Trims
+    - Respawnable Animals
+    - Respawningshulkers
+    - Right Click Harvest
+    - Rotten Flesh Leather
+    - Separated Leaves
+    - Shifting Wares
+    - Shulker Box Tooltip (Redundant with Peek?)
+    - Slot Cycler
+    - Stack Refill
+    - Stack to Nearby Chests
+    - Tax Free Levels
+    - Trading Post
+    - Traveler's Backpack
+    - Trims Reimagined
+    - Trowel
 
   - ### Visuals
     - 3D Skin Layers
@@ -124,6 +146,12 @@
     - Particle Effects
     - Particle Rain
     - Particular
+    - Show Me Your Skin!
+    - Subtle Effects (Also an audio tweak)
+    - Talk Bubbles
+    - Tidal
+    - Tiny Item Animations
+    - Traveler's Titles
 
   - ### Sounds
     - AmbientSounds
@@ -134,11 +162,37 @@
     - Dynamic Surroundings (Also a visual tweak)
     - Immersive Thunder
     - Presence Footsteps
+    - #### Simple Voice Chat
+      - Simple Voice Chat
+      - Simple Voice Chat Enhanced Groups
+      - Simple Voice Chat Global Spectator
+      - Simple Voice Chat Radio
+      - Soundboard Core
+    - Sound Physics Remastered
+    - Sounds
+    - Subtle Effects (Also a visual tweak)
 
   - ### Gameplay
     - Advanced Netherite
+    - #### RPG Series
+      - Additional RPG Jewelry
+      - Archers
+      - Archers Expansion
+      - Armory
+      - Arsenal
+      - Berserker
+      - Elemental Wizards
+      - Forcemaster Class
+      - Gazebos
+      - Jewelry
+      - More Relics
+      - More RPG Classes
+      - Paladins & Priests
+      - Relics
+      - Rogues & Warriors
+      - Runes
+      - Skill Tree
     - Air Hop
-    - Amendments
     - Better Combat
     - BetterDays
     - Block Runner
@@ -158,7 +212,17 @@
     - Gipples Galore
     - Hardcore Revival
     - Illager Invasion
+    - #### LevelZ
+      - JobsAddon
+      - LevelZ
+      - RPGSeriesCompatLevelZ
     - Just Hammers
+    - #### Loot & Explore
+      - L&E Archers-Add On
+      - L&E Paladins-Add On
+      - L&E Rogues-Add On
+      - L&E Wizards-Add On
+      - Loot & Explore
     - Linked Chests
     - Lootr
     - Luna Slimes
@@ -167,29 +231,14 @@
     - Nether Portal Spread
     - Nyf's Spiders
     - Pufferfish's Skills
-    - #### RPG Series
-      - Additional RPG Jewelry
-      - Archers
-      - Archers Expansion
-      - Armory
-      - Arsenal
-      - Berserker
-      - Elemental Wizards
-      - Forcemaster Class
-      - Gazebos
-      - Jewelry
-      - More Relics
-      - More RPG Classes
-      - Paladins & Priests
-    - #### Loot & Explore
-      - L&E Archers-Add On
-      - L&E Paladins-Add On
-      - L&E Rogues-Add On
-      - L&E Wizards-Add On
-      - Loot & Explore
-    - #### LevelZ
-      - JobsAddon
-      - LevelZ
+    - Sculk Expansion
+    - Serene Seasons
+    - Snowy Biomes
+    - Snuffles
+    - Sword Blocking Mechanics
+    - Teeny Tiny Skeletons
+    - Tom's Simple Storage Mod
+    - Tough As Nails
     
   - ### World Generation & Dimensions
     - Better End
@@ -198,26 +247,33 @@
     - Climate Rivers
     - Continents
     - Deeper and Darker
+    - #### Dungeons and Taverns
+      - Dungeons and Taverns
+      - ... Ancient City Overhaul
+      - ... Desert Temple Replacement
+      - ... Jungle Temple Replacement
+      - ... Nether Fortress Overhaul
+      - ... Ocean Monument Replacement
+      - ... Pillager Outpost Overhaul
+      - ... Stronghold Overhaul
+      - ... Swamp Hut Overhaul
     - Endercon
     - Eternal Nether
     - Explorify
     - Hearths
-    - #### Dungeons and Taverns
-      - Dungeons and Taverns
-      - Ancient City Overhaul
-      - Desert Temple Replacement
-      - Jungle Temple Replacement
-      - Nether Fortress Overhaul
-      - Ocean Monument Replacement
-      - Pillager Outpost Overhaul
-      - Stronghold Overhaul
-      - Swamp Hut Overhaul
     - #### Stardust Labs
       - Incendium
       - Nullscape
+      - Structory
+      - Structory Towers
+      - Terralith
+    - Tectonic
+    - The Aether
+    - Towns and Towers
 
   - ### Miscellaneous
     - Accessories
+    - Amendments
     - Capes
     - Completionist's Index
     - Door Knocking
@@ -230,6 +286,15 @@
     - Paper Doll
     - Realistic Bees
     - Realistic Fire Spread
+    - Sit
+    - Sooty Chimneys
+    - Soul Candles
+    - Soul Fire'd
+    - Stoneworks
+    - Straw Statues
+    - Supplementaries
+    - Tooltip Rareness
+    - Trinkets
 
   - ### UI Tweaks
     - Auto HUD
@@ -249,6 +314,10 @@
     - Mod Menu
     - Pick Up Notifier
     - Raised
+    - Smooth Scrolling Refurbished
+    - Status Effect Bars
+    - Stylish Effects
+    - Tooltip Scroll
 
   - ### Utilities, Tools & Fixes
     - Anticheat
@@ -275,6 +344,16 @@
     - Paxi
     - Polymer
     - Raise Sound Limit Simplified
+    - Reese's Sodium Options
+    - Replay Mod
+    - Resource Pack Overrides
+    - SeedGuard
+    - Server Replay Mod
+    - Skeleton AI Fix
+    - SkinRestorer
+    - SkinShuffle
+    - Snapper
+    - Tag Tooltips
 
   - ### Libraries & APIs
     - Admiral
@@ -322,102 +401,19 @@
     - Prism
     - Puzzles Lib
     - Ranged Weapon API
+    - Resourceful Lib
+    - Searchables
+    - Shield API
+    - Spell Engine
+    - Spell Power Attribute
+    - Structure Pool API
+    - SuperMartijn642's Config Lib
+    - TCD Commons API
+    - TerraBlender
+    - UniLib
 
 ### Unsorted
 
-- ProPlacer-v21.1.1-1.21.1-Fabric.jar
-- puffish_skills-0.16.5-1.21-fabric.jar
-- PuzzlesLib-v21.1.38-1.21.1-Fabric.jar
-- radio-1.1.1+1.20.6.fabric.jar
-- raised-fabric-1.21.1-5.0.1.jar
-- ranged_weapon_api-2.1.1+1.21.1.jar
-- realisticbees-1.21.1-4.2.jar
-- realisticfirespread-1.21-r1.jar
-- recipetweaks-1.3.jar
-- redstonepen-1.21.1-fabric-1.11.43.jar
-- reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar
-- reimagined-trims-1.1.1.jar
-- relics-1.0.7+1.21.1.jar
-- replaymod-1.21-2.6.23.jar
-- resourcefullib-fabric-1.21-3.0.12.jar
-- ResourcePackOverrides-v21.1.0-1.21.1-Fabric.jar
-- RespawningAnimals-v21.1.2-1.21.1-Fabric.jar
-- respawningshulkers-1.21.1-4.1.jar
-- rightclickharvest-fabric-4.5.3+1.21.1.jar
-- rogues-2.5.2+1.21.1.jar
-- rotten-flesh-leather-v1.0.1.jar
-- rpgseriescompatlevelz-1.0.0.jar
-- rsls-1.1.9.jar
-- runes-1.1.3+1.21.1.jar
-- sculk-expansion-1.3.3.jar
-- Searchables-fabric-1.21.1-1.0.2.jar
-- seedguard+1.20.5-rc3-1.0.1.jar
-- separatedleaves-2.6.1-fabric-1.21.1.jar
-- SereneSeasons-fabric-1.21.1-10.1.0.1.jar
-- servercore-fabric-1.5.10+1.21.1.jar
-- ServerReplay-1.2.10+mc1.21.1.jar
-- servux-fabric-1.21-0.3.14.jar
-- ShieldAPI-2.0.2+1.21.1.jar
-- shifting-wares-2.2.3+1.21.jar
-- show-me-your-skin-1.11.3+1.21.jar
-- shulkerboxtooltip-fabric-5.1.6+1.21.1.jar
-- simplechatbridge-1.0.3+mc1.21.1.jar
-- sit-1.21-28.jar
-- SkeletonAIFix-v21.1.1-1.21.1-Fabric.jar
-- skill_tree_rpgs-1.1.0+1.21.1.jar
-- skinlayers3d-fabric-1.9.0-mc1.21.jar
-- skinrestorer-2.4.3+1.21-fabric.jar
-- SkinShuffle-2.9.1+1.21.jar
-- SlotCycler-v21.1.1-1.21.1-Fabric.jar
-- SmoothScrollingRefurbished+1.21-1.1.4.jar
-- snapper-1.1+1.21.1.jar
-- snuffles-1.3.0+1.21.1.jar
-- sodium-extra-fabric-0.6.0+mc1.21.1.jar
-- sodium-fabric-0.6.9+mc1.21.1.jar
-- sootychimneys-fabric-1.3.2.jar
-- SoulCandles-1.2.1+mc1.21.jar
-- soul-fire-d-fabric-1.21-5.1.6.jar
-- sound-physics-remastered-fabric-1.21.1-1.4.15.jar
-- sounds-2.4.13.1+lts+1.21.1+fabric.jar
-- spark-1.10.109-fabric.jar
-- spectator-chat-1.0.0-beta.1.jar
-- spell_engine-1.7.1+1.21.1.jar
-- spell_power-1.3.0+1.21.1.jar
-- stackrefill-1.21.1-4.9.jar
-- stack-to-nearby-chests-mc1.21.1-0.5.10.jar
-- status-effect-bars-1.0.6.jar
-- Stoneworks-v21.1.0-1.21.1-Fabric.jar
-- StrawStatues-v21.1.0-1.21.1-Fabric.jar
-- Structory_1.21.x_v1.3.11.jar
-- Structory_Towers_1.21.x_v1.0.13.jar
-- structure_pool_api-1.1.3+1.21.1.jar
-- StylishEffects-v21.1.1-1.21.1-Fabric.jar
-- SubtleEffects-fabric-1.21.1-1.12.1.jar
-- supermartijn642configlib-1.1.8-fabric-mc1.21.jar
-- supplementaries-1.21-3.4.9-fabric.jar
-- svc-soundboard-0.7.2+1.21.jar
-- SwordBlockingMechanics-v21.1.1-1.21.1-Fabric.jar
-- t_and_t-neoforge-fabric-1.13.2.jar
-- tagtooltips-fabric-1.21.1-1.2.0.jar
-- talkbubbles-1.0.8.jar
-- TaxFreeLevels-1.4.7-fabric-1.21.1.jar
-- tcdcommons-3.12.7+fabric-1.21.jar
-- tectonic-3.0.12-fabric-1.21.1.jar
-- TerraBlender-fabric-1.21.1-4.1.0.8.jar
-- Terralith_1.21.x_v2.5.8.jar
-- tia-fabric-1.21-1.2.1.jar
-- tidal-0.0.2-beta.jar
-- TinySkeletons-v21.1.0-1.21.1-Fabric.jar
-- toms_storage_fabric-1.21-2.2.2.jar
-- tooltiprareness-1.0.9.jar
-- tooltip-scroll-1.4.0+1.21.jar
-- ToughAsNails-fabric-1.21.1-10.1.0.13.jar
-- TradingPost-v21.1.0-1.21.1-Fabric.jar
-- travelersbackpack-fabric-1.21.1-10.1.24.jar
-- TravelersTitles-1.21.1-Fabric-5.1.3.jar
-- trimsreimagined-1.0.0.jar
-- trinkets-3.10.0.jar
-- trowel-1.4.0.jar
 - UniLib-1.1.1+1.21.1-fabric.jar
 - universal_ores-v1.6.1.jar
 - UniversalBoneMeal-v21.1.0-1.21.1-Fabric.jar
