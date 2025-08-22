@@ -1,4 +1,3 @@
-
 # Changelog
 
 ## v0.1.0-alpha
@@ -480,6 +479,15 @@
   - Alacrity
   - Animated Doors
   - Ashen
+
+- Added shader packs
+
+  - Bliss
+  - BSL
+  - Hysteria
+  - Insanity
+  - photon
+  - rethinking voxels
 
 ViaFabricPlus conflicts with Legendary Tooltips
 
