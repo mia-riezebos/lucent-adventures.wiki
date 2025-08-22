@@ -2,17 +2,17 @@
 
 ## v0.1.1-alpha
 
+- Updated configurations
+	- Set BetterDays speed to 0.1 for both day & night, resulting in a 3 hour day-night cycle
+
+---
+
 - Added mods
   - [Jade Addons](https://modrinth.com/mod/jade-addons-fabric)*
 
 ## v0.1.0-alpha
 
 \* Items marked with a \* require explicit attribution, and thus will be included in ALL abridged mod lists and descriptions for Lucent Adventures.
-
-- Updated configurations
-	- Set BetterDays speed to 0.1 for both day & night, resulting in a 3 hour day-night cycle
-
----
 
 - Added mods
   - ### Performance & Optimization
@@ -99,107 +99,108 @@
     - [InvMove](https://modrinth.com/mod/invmove)
     - [Jade*](https://modrinth.com/mod/jade)
     - [Leave My Bars Alone](https://modrinth.com/mod/leave-my-bars-alone)
-    - Leaves Be Gone
-    - Mobs Always Drop
-    - Mouse Tweaks
-    - No Animals Tempt Delay
-    - Northern Compass
-    - Overflowing Bars
-    - Passive Shield
-    - Peek
-    - Persistent
-    - Pet Protect
-    - PocketWatch
-    - Polymorph
-    - Portable Crafting
-    - Pro Placer
-    - Recipe Tweaks
-    - Redstone Pen
-    - Reimagined Trims
-    - Respawnable Animals
-    - Respawningshulkers
-    - Right Click Harvest
-    - Rotten Flesh Leather
-    - Separated Leaves
-    - Shifting Wares
-    - Shulker Box Tooltip (Redundant with Peek?)
-    - Slot Cycler
-    - Stack Refill
-    - Stack to Nearby Chests
-    - Tax Free Levels
-    - Trading Post
-    - Traveler’s Backpack
-    - Trims Reimagined
-    - Trowel
-    - Universal Bone Meal
-    - Universal Enchants
-    - Universal Ores
-    - Vanilla Refresh
-    - Villager Converting
-    - Villager Names
-    - Villager Trading Plus
-    - Visual Workbench
+    - [Leaves Be Gone](https://modrinth.com/mod/leaves-be-gone)
+    - [Mobs Always Drop](https://modrinth.com/mod/mobs-always-drop)*
+    - [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)
+    - [No Animals Tempt Delay](https://modrinth.com/mod/no-animal-tempt-delay)*
+    - [Northern Compass](https://modrinth.com/mod/northerncompass)*
+    - [Overflowing Bars](https://modrinth.com/mod/overflowing-bars)
+    - [Passive Shield](https://modrinth.com/mod/passive-shield)*
+    - [Peek](https://modrinth.com/mod/peek)*
+    - [Persistent](https://modrinth.com/mod/persistent-parrots)*
+    - [Pet Protect](https://modrinth.com/mod/petprotect)
+    - [PocketWatch](https://modrinth.com/mod/pocketwatch)
+    - [Polymorph](https://modrinth.com/mod/polymorph)
+    - [Portable Crafting](https://modrinth.com/mod/portable-crafting)
+    - [Pro Placer](https://modrinth.com/mod/pro-placer)
+    - [Recipe Tweaks](https://modrinth.com/datapack/recipetweaks)*
+    - [Redstone Pen](https://modrinth.com/mod/redstonepen)
+    - [Reimagined Trims](https://modrinth.com/datapack/reimagined-trims)*
+    - [Respawnable Animals](https://modrinth.com/mod/respawning-animals)
+    - [Respawningshulkers](https://modrinth.com/mod/respawning-shulkers)*
+    - [Right Click Harvest](https://modrinth.com/mod/rightclickharvest)
+    - [Rotten Flesh Leather](https://modrinth.com/datapack/rotten-flesh-leather)
+    - [Separated Leaves](https://modrinth.com/mod/separatedleaves)*
+    - [Shifting Wares](https://modrinth.com/mod/shifting-wares)*
+    - [Shulker Box Tooltip (Redundant with Peek?)](https://modrinth.com/mod/shulkerboxtooltip)
+    - [Slot Cycler](https://modrinth.com/mod/slot-cycler)
+    - [Stack Refill](https://modrinth.com/mod/stack-refill)*
+    - [Stack to Nearby Chests](https://modrinth.com/mod/stack-to-nearby-chests)
+    - [Tax Free Levels](https://modrinth.com/mod/tax-free-levels)
+    - [Trading Post](https://modrinth.com/mod/trading-post)
+    - [Traveler’s Backpack](https://modrinth.com/mod/travelersbackpack)
+    - [Trims Reimagined](https://modrinth.com/mod/trims-reimagined)
+    - [Trowel](https://modrinth.com/mod/trowel)
+    - [Universal Bone Meal](https://modrinth.com/mod/universal-bone-meal)
+    - [Universal Enchants](https://modrinth.com/mod/universal-enchants)
+    - [Universal Ores](https://modrinth.com/mod/universal_ores)* [LICENSE](https://github.com/DawnTeamMC/UniversalOres/blob/main/LICENSE.md)
+    - [Vanilla Refresh](https://modrinth.com/datapack/vanilla-refresh)
+    - [Villager Converting](https://modrinth.com/mod/villager-converting)
+    - [Villager Names](https://modrinth.com/mod/villager-names-serilum)*
+    - [Villager Trading Plus](https://modrinth.com/mod/trading+)
+    - [Visual Workbench](https://modrinth.com/mod/visual-workbench)
     - #### Xaero’s
-      - Xaero’s Minmap
-      - Xaero’s World Map
-      - XaeroPlus
-      - XaeroZoomout
+      - [Xaero’s Minmap](https://modrinth.com/mod/xaeros-minimap)*
+      - [Xaero’s World Map](https://modrinth.com/mod/xaeros-world-map)*
+      - [XaeroPlus](https://modrinth.com/mod/xaeroplus)
+      - [Xaero Zoomout](https://modrinth.com/mod/xaero-zoomout)*
   - ### Visuals
-    - 3D Skin Layers
-    - Advancement Plaques
-    - AmbientEnvironment
-    - Animated Doors
-    - Bedrock Inventory Animations
-    - Better Animations
-    - Better Third Person
-    - Camera Overhaul
-    - Continuity
-    - Dyed Flames
-    - Dynamic Surroundings (Also an audio tweak)
-    - Eating Animation
-    - Effective
-    - Elytra Physics
-    - EnhancedVisuals
-    - Explosive Enhancement
-    - Falling Leaves
-    - First Person Model
-    - Footprint Particle
-    - Iris
-    - LambDynamicLights
-    - Make Bubbles Pop
-    - NotEnoughAnimations
-    - Particle Effects
-    - Particle Rain
-    - Particular
-    - Show Me Your Skin!
-    - Subtle Effects (Also an audio tweak)
-    - Talk Bubbles
-    - Tidal
-    - Tiny Item Animations
-    - Traveler’s Titles
-    - Visuality
-    - Wakes
+    - [3D Skin Layers](https://modrinth.com/mod/3dskinlayers)
+    - [Advancement Plaques](https://modrinth.com/mod/advancement-plaques)*
+    - [AmbientEnvironment](https://modrinth.com/mod/ambient-environment)
+    - [Animated Doors](https://modrinth.com/datapack/animated-doors)
+    - [Bedrock Inventory Animations](https://modrinth.com/mod/bia)
+    - [Better Animations](https://modrinth.com/mod/better-animations-collection)
+    - [Better Third Person](https://modrinth.com/mod/better-third-person)*
+    - [Camera Overhaul](https://modrinth.com/mod/cameraoverhaul)
+    - [Continuity](https://modrinth.com/mod/continuity)
+    - [Dyed Flames](https://modrinth.com/mod/dyed-flames)
+    - [Dynamic Surroundings (Also an audio tweak)](https://modrinth.com/mod/dynamicsurroundingsfabric)
+    - [Eating Animation](https://modrinth.com/mod/eating-animation)
+    - [Effective](https://modrinth.com/mod/effective)*
+    - [Elytra Physics](https://modrinth.com/mod/elytra-physics)
+    - [EnhancedVisuals](https://modrinth.com/mod/enhancedvisuals)
+    - [Explosive Enhancement](https://modrinth.com/mod/explosive-enhancement)
+    - [Falling Leaves](https://modrinth.com/mod/fallingleaves)
+    - [First Person Model](https://modrinth.com/mod/first-person-model)
+    - [Footprint Particle](https://modrinth.com/mod/footprintparticle)
+    - [Iris](https://modrinth.com/mod/iris)
+    - [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
+    - [Make Bubbles Pop](https://modrinth.com/mod/make_bubbles_pop)
+    - [NotEnoughAnimations](https://modrinth.com/mod/not-enough-animations)
+    - [Particle Effects](https://modrinth.com/mod/particle-effects)
+    - [Particle Rain](https://modrinth.com/mod/particle-rain)
+    - [Particular](https://modrinth.com/mod/particular)
+    - [Show Me Your Skin!](https://modrinth.com/mod/show-me-your-skin)
+    - [Subtle Effects (Also an audio tweak)](https://modrinth.com/mod/subtle-effects)*
+    - [Talk Bubbles](https://modrinth.com/mod/talkbubbles)
+    - [Tidal](https://modrinth.com/mod/tidal-waves)
+    - [Tiny Item Animations](https://modrinth.com/mod/tiny-item-animations)* [LICENSE](https://github.com/Trivaxy/Tiny-Item-Animations/blob/multiloader-1.21/LICENSE)
+    - [Traveler’s Titles](https://modrinth.com/mod/travelers-titles)
+    - [Visuality](https://modrinth.com/mod/visuality)
+    - [Wakes](https://modrinth.com/mod/wakes)
   - ### Sounds
-    - AmbientSounds
-    - AudioPlayer
-    - Auditory
-    - Cool Rain
-    - Drip Sounds
-    - Dynamic Surroundings (Also a visual tweak)
-    - Immersive Thunder
-    - Presence Footsteps
+    - [AmbientSounds](https://modrinth.com/mod/ambientsounds)
+    - [AudioPlayer](https://modrinth.com/mod/audioplayer)*
+    - [Auditory](https://modrinth.com/mod/auditory)
+    - [Cool Rain](https://modrinth.com/mod/coolrain)*
+    - [Drip Sounds](https://modrinth.com/mod/dripsounds)
+    - [Dynamic Surroundings (Also a visual tweak)](https://modrinth.com/mod/dynamicsurroundingsfabric)
+    - [Immersive Thunder](https://modrinth.com/mod/immersivethunder)
+    - [Presence Footsteps](https://modrinth.com/mod/presence-footsteps)
     - #### Simple Voice Chat
-      - Simple Voice Chat
-      - Simple Voice Chat Enhanced Groups
-      - Simple Voice Chat Global Spectator
-      - Simple Voice Chat Radio
-      - Voice Chat Interaction
-      - Voice Chat Soundboard
-      - Voice Messages
-      - Wiretap
-    - Sound Physics Remastered
-    - Sounds
-    - Subtle Effects (Also a visual tweak)
+      - [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat)*
+      - [Simple Voice Chat Discord Bridge](https://modrinth.com/mod/enhanced-groups)*
+      - [Simple Voice Chat Enhanced Groups](https://modrinth.com/plugin/simple-voice-chat-discord-bridge)
+      - [Simple Voice Chat Global Spectator](https://modrinth.com/mod/voice-chat-global-spectator-chat)
+      - [Simple Voice Chat Radio](https://modrinth.com/mod/simple-voice-chat-radio)*
+      - [Voice Chat Interaction](https://modrinth.com/mod/voice-chat-interaction)*
+      - [Voice Chat Soundboard](https://modrinth.com/mod/voicechat-soundboard)
+      - [Voice Messages](https://modrinth.com/plugin/voicemessages)*
+      - [Wiretap](https://modrinth.com/mod/wiretap)*
+    - [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered)
+    - [Sounds](https://modrinth.com/mod/sound)*
+    - [Subtle Effects (Also a visual tweak)](https://modrinth.com/mod/subtle-effects)*
   - ### Gameplay
     - Advanced Netherite
     - #### RPG Series
